@@ -1,0 +1,1201 @@
+survey_id,gender,customer_type,age,type_of_travel,class,flight_distance_km,inflight_wifi_service,seat_comfort,food_and_drink,cleanliness,ease_of_online_booking,baggage_handling,departure_delay_minutes,overall_satisfaction
+SRV-80001,Female,Loyal Customer,37,Business travel,Eco Plus,1200,1,2,2,3,1,5,15,neutral or dissatisfied
+SRV-80002,Female,Loyal Customer,35,Business travel,Business,900,4,4,3,3,3,4,18,satisfied
+SRV-80003,Female,Disloyal Customer,41,Business travel,Eco,235,2,4,4,2,3,2,32,neutral or dissatisfied
+SRV-80004,Female,Loyal Customer,35,Personal Travel,Business,960,4,3,2,5,4,2,17,neutral or dissatisfied
+SRV-80005,Male,Loyal Customer,18,Personal Travel,Eco,512,1,2,1,3,3,2,20,neutral or dissatisfied
+SRV-80006,Female,Loyal Customer,27,Business travel,Business,963,1,3,2,4,5,4,45,neutral or dissatisfied
+SRV-80007,Male,Loyal Customer,35,Business travel,Business,1585,4,3,4,3,4,4,9,satisfied
+SRV-80008,Female,Loyal Customer,34,Business travel,Eco,498,2,3,3,3,4,3,3,neutral or dissatisfied
+SRV-80009,Female,Loyal Customer,18,Personal Travel,Eco,674,1,2,2,2,3,1,2,neutral or dissatisfied
+SRV-80010,Male,Disloyal Customer,28,Personal Travel,Eco,2068,3,4,2,3,1,4,7,neutral or dissatisfied
+SRV-80011,Female,Loyal Customer,57,Business travel,Business,4613,3,5,3,2,3,3,8,neutral or dissatisfied
+SRV-80012,Male,Loyal Customer,50,Business travel,Eco,752,2,2,2,3,3,3,51,neutral or dissatisfied
+SRV-80013,Female,Loyal Customer,35,Business travel,Eco,3041,2,2,2,3,3,1,4,neutral or dissatisfied
+SRV-80014,Male,Disloyal Customer,28,Personal Travel,Business,477,3,3,4,3,2,4,0,neutral or dissatisfied
+SRV-80015,Female,Loyal Customer,26,Business travel,Business,696,3,3,4,2,2,3,6,neutral or dissatisfied
+SRV-80016,Male,Loyal Customer,46,Personal Travel,Eco,671,1,3,1,2,3,3,59,neutral or dissatisfied
+SRV-80017,Female,Loyal Customer,26,Business travel,Eco,363,2,2,2,2,4,4,21,neutral or dissatisfied
+SRV-80018,Male,Loyal Customer,31,Business travel,Eco,374,1,3,3,2,3,4,3,neutral or dissatisfied
+SRV-80019,Male,Loyal Customer,18,Personal Travel,Eco Plus,974,4,4,1,4,4,3,8,neutral or dissatisfied
+SRV-80020,Male,Disloyal Customer,42,Personal Travel,Eco,1226,2,3,3,3,4,3,43,neutral or dissatisfied
+SRV-80021,Female,Loyal Customer,50,Personal Travel,Business,435,1,4,4,4,3,4,1,neutral or dissatisfied
+SRV-80022,Female,Loyal Customer,32,Personal Travel,Eco,1072,2,2,2,3,2,4,9,neutral or dissatisfied
+SRV-80023,Female,Loyal Customer,49,Business travel,Eco,1268,1,2,1,2,3,3,14,neutral or dissatisfied
+SRV-80024,Male,Loyal Customer,41,Personal Travel,Eco,2058,3,2,2,2,3,5,4,neutral or dissatisfied
+SRV-80025,Male,Loyal Customer,42,Personal Travel,Business,1471,2,3,3,3,3,3,5,neutral or dissatisfied
+SRV-80026,Male,Disloyal Customer,20,Business travel,Business,2054,3,4,5,3,4,2,9,satisfied
+SRV-80027,Male,Disloyal Customer,41,Personal Travel,Eco Plus,1420,2,1,2,3,4,4,10,neutral or dissatisfied
+SRV-80028,Female,Loyal Customer,24,Business travel,Business,2989,3,1,3,4,3,2,4,neutral or dissatisfied
+SRV-80029,Male,Loyal Customer,48,Business travel,Eco,1269,3,4,1,2,4,3,13,neutral or dissatisfied
+SRV-80030,Male,Disloyal Customer,34,Business travel,Eco Plus,3028,2,2,2,3,4,2,44,neutral or dissatisfied
+SRV-80031,Female,Disloyal Customer,45,Business travel,Business,916,3,5,3,2,4,2,0,neutral or dissatisfied
+SRV-80032,Female,Loyal Customer,36,Business travel,Eco Plus,639,2,3,1,3,2,2,27,neutral or dissatisfied
+SRV-80033,Female,Disloyal Customer,28,Personal Travel,Eco Plus,1604,3,2,1,3,1,4,10,neutral or dissatisfied
+SRV-80034,Female,Loyal Customer,36,Personal Travel,Business,576,1,3,2,3,5,3,1,neutral or dissatisfied
+SRV-80035,Female,Disloyal Customer,43,Personal Travel,Eco,685,2,3,4,1,4,3,16,neutral or dissatisfied
+SRV-80036,Female,Loyal Customer,29,Business travel,Eco Plus,453,3,3,2,5,3,5,17,satisfied
+SRV-80037,Male,Loyal Customer,30,Business travel,Business,2259,3,3,2,4,2,3,3,neutral or dissatisfied
+SRV-80038,Male,Loyal Customer,34,Personal Travel,Eco,1835,3,1,1,4,1,2,17,neutral or dissatisfied
+SRV-80039,Male,Loyal Customer,39,Business travel,Eco,544,3,2,4,2,3,3,16,neutral or dissatisfied
+SRV-80040,Female,Loyal Customer,45,Business travel,Business,2448,1,4,3,2,3,1,1,neutral or dissatisfied
+SRV-80041,Female,Loyal Customer,27,Business travel,Eco,2128,2,3,3,3,2,3,4,neutral or dissatisfied
+SRV-80042,Female,Disloyal Customer,33,Personal Travel,Business,719,5,5,4,4,3,4,3,satisfied
+SRV-80043,Female,Loyal Customer,50,Personal Travel,Business,1076,2,3,3,4,3,3,10,neutral or dissatisfied
+SRV-80044,Female,Loyal Customer,26,Personal Travel,Eco,419,5,2,1,3,3,2,35,neutral or dissatisfied
+SRV-80045,Female,Loyal Customer,36,Business travel,Eco,3255,2,1,2,2,4,3,10,neutral or dissatisfied
+SRV-80046,Male,Loyal Customer,33,Business travel,Eco,2666,1,1,1,4,2,3,16,neutral or dissatisfied
+SRV-80047,Female,Disloyal Customer,28,Business travel,Eco,969,3,3,1,2,4,4,10,neutral or dissatisfied
+SRV-80048,Male,Loyal Customer,48,Business travel,Eco Plus,442,2,2,3,1,3,3,1,neutral or dissatisfied
+SRV-80049,Female,Loyal Customer,43,Business travel,Eco,530,3,2,3,3,4,2,5,neutral or dissatisfied
+SRV-80050,Male,Loyal Customer,42,Personal Travel,Eco Plus,366,2,5,1,3,3,2,10,neutral or dissatisfied
+SRV-80051,Female,Loyal Customer,41,Business travel,Eco,455,1,3,2,4,3,4,1,neutral or dissatisfied
+SRV-80052,Female,Loyal Customer,26,Personal Travel,Eco,1764,1,2,2,3,3,3,0,neutral or dissatisfied
+SRV-80053,Male,Loyal Customer,35,Personal Travel,Eco,1145,2,4,4,4,3,3,3,neutral or dissatisfied
+SRV-80054,Female,Loyal Customer,24,Business travel,Eco,1606,4,1,3,3,3,3,13,neutral or dissatisfied
+SRV-80055,Male,Disloyal Customer,29,Business travel,Eco,433,2,3,4,2,1,2,7,neutral or dissatisfied
+SRV-80056,Female,Loyal Customer,31,Personal Travel,Business,9824,5,4,2,2,2,3,2,neutral or dissatisfied
+SRV-80057,Female,Loyal Customer,39,Personal Travel,Eco,1889,4,1,3,3,4,3,2,neutral or dissatisfied
+SRV-80058,Male,Loyal Customer,39,Business travel,Eco Plus,974,4,2,2,2,2,2,1,neutral or dissatisfied
+SRV-80059,Female,Loyal Customer,43,Personal Travel,Eco,1394,4,3,2,4,3,2,1,neutral or dissatisfied
+SRV-80060,Female,Loyal Customer,38,Business travel,Business,3992,1,4,1,4,3,4,1,neutral or dissatisfied
+SRV-80061,Female,Loyal Customer,39,Personal Travel,Eco,1620,3,3,1,2,3,1,24,neutral or dissatisfied
+SRV-80062,Female,Loyal Customer,38,Business travel,Business,656,2,5,2,4,3,3,2,neutral or dissatisfied
+SRV-80063,Male,Loyal Customer,32,Business travel,Eco,1654,2,3,3,4,3,4,2,neutral or dissatisfied
+SRV-80064,Male,Loyal Customer,55,Business travel,Eco,1270,3,2,2,3,2,3,23,neutral or dissatisfied
+SRV-80065,Female,Loyal Customer,52,Business travel,Eco Plus,2332,2,2,2,2,2,2,2,neutral or dissatisfied
+SRV-80066,Male,Loyal Customer,47,Business travel,Eco,357,3,1,1,1,5,1,2,neutral or dissatisfied
+SRV-80067,Female,Loyal Customer,23,Business travel,Eco,210,3,1,2,3,2,1,0,neutral or dissatisfied
+SRV-80068,Male,Loyal Customer,21,Business travel,Business,510,3,4,3,5,3,2,46,neutral or dissatisfied
+SRV-80069,Female,Loyal Customer,58,Personal Travel,Eco,2543,2,2,3,2,2,3,0,neutral or dissatisfied
+SRV-80070,Female,Loyal Customer,44,Personal Travel,Business,1593,3,5,5,3,3,3,17,satisfied
+SRV-80071,Male,Loyal Customer,47,Personal Travel,Business,1466,3,4,3,3,3,5,5,satisfied
+SRV-80072,Female,Loyal Customer,34,Personal Travel,Eco,2159,3,2,2,3,3,3,6,neutral or dissatisfied
+SRV-80073,Female,Loyal Customer,21,Business travel,Business,2252,2,3,2,3,2,3,11,neutral or dissatisfied
+SRV-80074,Female,Loyal Customer,34,Business travel,Business,278,4,4,4,3,4,5,10,satisfied
+SRV-80075,Female,Loyal Customer,34,Personal Travel,Eco,2493,1,3,2,4,1,5,8,neutral or dissatisfied
+SRV-80076,Female,Loyal Customer,20,Business travel,Business,438,1,4,4,3,3,3,12,neutral or dissatisfied
+SRV-80077,Male,Loyal Customer,27,Personal Travel,Eco,540,3,1,1,4,3,4,3,neutral or dissatisfied
+SRV-80078,Male,Loyal Customer,29,Personal Travel,Business,2767,2,5,4,3,3,4,2,satisfied
+SRV-80079,Female,Loyal Customer,36,Business travel,Eco,860,2,3,3,1,1,3,11,neutral or dissatisfied
+SRV-80080,Male,Disloyal Customer,58,Personal Travel,Eco Plus,456,2,3,2,4,3,2,1,neutral or dissatisfied
+SRV-80081,Female,Disloyal Customer,55,Business travel,Eco,567,1,3,2,2,3,4,8,neutral or dissatisfied
+SRV-80082,Female,Disloyal Customer,56,Personal Travel,Business,2900,4,3,2,4,3,4,34,neutral or dissatisfied
+SRV-80083,Male,Loyal Customer,43,Business travel,Eco,943,2,4,4,4,3,3,8,neutral or dissatisfied
+SRV-80084,Female,Loyal Customer,37,Business travel,Eco,1275,2,2,2,1,3,3,18,neutral or dissatisfied
+SRV-80085,Male,Disloyal Customer,39,Personal Travel,Eco Plus,1757,1,3,2,2,1,3,6,neutral or dissatisfied
+SRV-80086,Male,Loyal Customer,47,Business travel,Eco Plus,399,3,3,2,4,1,3,11,neutral or dissatisfied
+SRV-80087,Male,Loyal Customer,67,Business travel,Eco Plus,286,3,1,1,2,4,3,10,neutral or dissatisfied
+SRV-80088,Female,Loyal Customer,43,Business travel,Eco,519,5,1,2,3,4,4,6,neutral or dissatisfied
+SRV-80089,Female,Loyal Customer,41,Personal Travel,Business,350,4,5,3,5,2,4,23,satisfied
+SRV-80090,Male,Loyal Customer,41,Business travel,Eco Plus,3005,2,2,1,3,3,2,0,neutral or dissatisfied
+SRV-80091,Female,Loyal Customer,30,Personal Travel,Business,2554,2,4,3,3,3,4,2,neutral or dissatisfied
+SRV-80092,Male,Loyal Customer,31,Business travel,Eco,1473,3,2,1,3,1,3,6,neutral or dissatisfied
+SRV-80093,Male,Disloyal Customer,36,Personal Travel,Eco,1905,2,2,1,2,4,1,5,neutral or dissatisfied
+SRV-80094,Male,Disloyal Customer,25,Personal Travel,Eco,508,3,4,2,1,4,5,0,neutral or dissatisfied
+SRV-80095,Male,Loyal Customer,19,Personal Travel,Eco,730,1,2,1,1,4,2,12,neutral or dissatisfied
+SRV-80096,Female,Loyal Customer,18,Business travel,Eco,2581,1,2,2,4,2,3,4,neutral or dissatisfied
+SRV-80097,Male,Loyal Customer,34,Personal Travel,Eco Plus,1254,3,4,1,2,3,4,10,neutral or dissatisfied
+SRV-80098,Female,Disloyal Customer,50,Business travel,Eco,982,3,1,3,3,3,4,0,neutral or dissatisfied
+SRV-80099,Male,Loyal Customer,36,Business travel,Business,2032,3,5,4,4,3,3,3,satisfied
+SRV-80100,Male,Loyal Customer,53,Business travel,Eco,1215,1,2,2,4,1,3,5,neutral or dissatisfied
+SRV-80101,Female,Loyal Customer,37,Business travel,Business,2072,3,2,4,4,2,2,16,neutral or dissatisfied
+SRV-80102,Male,Loyal Customer,24,Personal Travel,Eco,627,3,3,4,3,1,2,3,neutral or dissatisfied
+SRV-80103,Male,Loyal Customer,50,Personal Travel,Eco Plus,966,1,1,1,1,3,2,7,neutral or dissatisfied
+SRV-80104,Male,Loyal Customer,52,Business travel,Eco Plus,324,2,2,4,1,5,1,4,neutral or dissatisfied
+SRV-80105,Male,Loyal Customer,22,Personal Travel,Eco,547,1,3,1,4,4,3,10,neutral or dissatisfied
+SRV-80106,Male,Disloyal Customer,33,Business travel,Eco,845,1,2,3,3,4,5,16,neutral or dissatisfied
+SRV-80107,Female,Loyal Customer,40,Business travel,Eco,1435,3,2,2,2,2,3,16,neutral or dissatisfied
+SRV-80108,Female,Loyal Customer,43,Business travel,Business,1140,2,3,4,4,3,4,0,neutral or dissatisfied
+SRV-80109,Female,Loyal Customer,46,Personal Travel,Eco,702,2,4,5,3,4,3,11,neutral or dissatisfied
+SRV-80110,Male,Loyal Customer,28,Personal Travel,Eco,610,3,2,3,2,4,2,3,neutral or dissatisfied
+SRV-80111,Male,Disloyal Customer,18,Personal Travel,Business,1489,3,2,2,3,3,4,3,neutral or dissatisfied
+SRV-80112,Female,Disloyal Customer,68,Business travel,Eco,652,3,2,2,3,2,2,14,neutral or dissatisfied
+SRV-80113,Female,Loyal Customer,49,Business travel,Eco,342,1,1,2,4,4,4,25,neutral or dissatisfied
+SRV-80114,Female,Loyal Customer,45,Personal Travel,Eco Plus,2444,1,3,3,4,2,2,13,neutral or dissatisfied
+SRV-80115,Male,Disloyal Customer,32,Personal Travel,Business,357,1,3,2,2,3,4,29,neutral or dissatisfied
+SRV-80116,Male,Disloyal Customer,28,Personal Travel,Eco,1804,2,2,2,4,2,4,6,neutral or dissatisfied
+SRV-80117,Male,Loyal Customer,32,Business travel,Eco,265,3,3,3,2,3,4,2,neutral or dissatisfied
+SRV-80118,Male,Loyal Customer,50,Business travel,Eco Plus,1258,1,1,5,2,3,4,47,neutral or dissatisfied
+SRV-80119,Male,Loyal Customer,32,Personal Travel,Eco Plus,428,4,3,3,1,4,3,4,neutral or dissatisfied
+SRV-80120,Male,Disloyal Customer,37,Business travel,Eco Plus,285,3,4,2,4,3,3,11,neutral or dissatisfied
+SRV-80121,Male,Disloyal Customer,27,Personal Travel,Eco,537,4,1,2,4,4,2,15,neutral or dissatisfied
+SRV-80122,Female,Disloyal Customer,51,Business travel,Eco,774,2,3,1,3,4,3,5,neutral or dissatisfied
+SRV-80123,Male,Loyal Customer,33,Personal Travel,Business,1551,4,4,3,3,4,4,9,satisfied
+SRV-80124,Female,Disloyal Customer,35,Personal Travel,Eco Plus,201,1,4,3,2,3,3,2,neutral or dissatisfied
+SRV-80125,Male,Loyal Customer,35,Business travel,Business,3592,2,4,2,5,5,3,0,satisfied
+SRV-80126,Female,Loyal Customer,26,Business travel,Business,1601,2,3,3,3,4,4,14,neutral or dissatisfied
+SRV-80127,Female,Loyal Customer,45,Personal Travel,Eco,1117,1,3,1,2,3,4,0,neutral or dissatisfied
+SRV-80128,Female,Loyal Customer,54,Business travel,Business,2205,4,5,3,4,3,4,2,satisfied
+SRV-80129,Female,Loyal Customer,43,Business travel,Business,1157,5,3,3,4,4,4,7,satisfied
+SRV-80130,Female,Loyal Customer,26,Business travel,Business,829,5,3,3,4,2,2,4,neutral or dissatisfied
+SRV-80131,Male,Disloyal Customer,35,Business travel,Business,1107,1,4,2,5,4,2,19,neutral or dissatisfied
+SRV-80132,Female,Disloyal Customer,30,Personal Travel,Eco Plus,1391,2,3,3,1,3,1,0,neutral or dissatisfied
+SRV-80133,Female,Loyal Customer,48,Business travel,Eco,407,4,2,3,3,2,3,9,neutral or dissatisfied
+SRV-80134,Male,Disloyal Customer,29,Personal Travel,Eco,858,1,3,4,2,3,3,31,neutral or dissatisfied
+SRV-80135,Female,Loyal Customer,52,Business travel,Eco,1061,4,3,2,3,4,2,2,neutral or dissatisfied
+SRV-80136,Male,Loyal Customer,32,Business travel,Business,2860,5,2,4,2,3,3,10,neutral or dissatisfied
+SRV-80137,Male,Loyal Customer,71,Business travel,Eco,8488,1,1,3,3,3,4,19,neutral or dissatisfied
+SRV-80138,Male,Loyal Customer,36,Business travel,Eco Plus,663,1,5,4,3,2,2,2,neutral or dissatisfied
+SRV-80139,Male,Loyal Customer,42,Business travel,Eco,442,3,2,2,3,4,3,10,neutral or dissatisfied
+SRV-80140,Male,Disloyal Customer,54,Business travel,Business,5799,3,4,3,5,3,5,2,satisfied
+SRV-80141,Male,Loyal Customer,35,Business travel,Eco,2691,2,2,3,2,3,2,8,neutral or dissatisfied
+SRV-80142,Male,Loyal Customer,39,Business travel,Eco,237,1,1,2,2,3,3,31,neutral or dissatisfied
+SRV-80143,Male,Loyal Customer,46,Personal Travel,Eco,2285,1,3,3,4,4,4,2,neutral or dissatisfied
+SRV-80144,Female,Loyal Customer,46,Personal Travel,Eco Plus,663,2,3,2,2,3,1,2,neutral or dissatisfied
+SRV-80145,Female,Loyal Customer,41,Business travel,Business,1942,3,2,3,4,4,3,2,neutral or dissatisfied
+SRV-80146,Male,Loyal Customer,29,Business travel,Business,1320,4,3,3,3,4,5,7,satisfied
+SRV-80147,Male,Loyal Customer,21,Personal Travel,Eco,1127,2,3,5,2,3,3,1,neutral or dissatisfied
+SRV-80148,Female,Loyal Customer,45,Personal Travel,Eco,317,2,3,3,3,3,3,7,neutral or dissatisfied
+SRV-80149,Female,Loyal Customer,36,Business travel,Business,845,1,3,5,4,4,5,13,satisfied
+SRV-80150,Female,Loyal Customer,46,Personal Travel,Eco,595,4,4,1,3,4,2,2,neutral or dissatisfied
+SRV-80151,Male,Loyal Customer,18,Personal Travel,Eco,1975,1,2,4,2,3,3,14,neutral or dissatisfied
+SRV-80152,Female,Loyal Customer,18,Business travel,Business,1304,2,4,4,4,4,1,6,neutral or dissatisfied
+SRV-80153,Male,Loyal Customer,51,Personal Travel,Business,738,3,3,1,4,3,5,0,neutral or dissatisfied
+SRV-80154,Male,Disloyal Customer,45,Personal Travel,Eco Plus,2298,3,2,1,2,2,4,5,neutral or dissatisfied
+SRV-80155,Female,Loyal Customer,66,Business travel,Eco,533,2,2,3,3,4,3,15,neutral or dissatisfied
+SRV-80156,Male,Loyal Customer,46,Personal Travel,Eco,626,2,2,3,3,5,3,7,neutral or dissatisfied
+SRV-80157,Male,Disloyal Customer,32,Business travel,Eco,2115,2,2,2,2,3,3,0,neutral or dissatisfied
+SRV-80158,Male,Loyal Customer,25,Personal Travel,Eco,887,2,2,2,2,4,3,24,neutral or dissatisfied
+SRV-80159,Female,Loyal Customer,43,Business travel,Business,754,1,4,2,3,2,3,5,neutral or dissatisfied
+SRV-80160,Female,Loyal Customer,30,Business travel,Eco,2534,1,1,1,3,3,4,3,neutral or dissatisfied
+SRV-80161,Female,Loyal Customer,27,Personal Travel,Business,887,5,4,1,4,3,4,42,neutral or dissatisfied
+SRV-80162,Female,Loyal Customer,38,Personal Travel,Eco,435,1,4,3,4,2,3,2,neutral or dissatisfied
+SRV-80163,Female,Loyal Customer,40,Personal Travel,Business,321,3,3,1,5,1,2,1,neutral or dissatisfied
+SRV-80164,Female,Loyal Customer,47,Business travel,Business,3468,2,4,4,3,2,3,18,neutral or dissatisfied
+SRV-80165,Female,Loyal Customer,55,Personal Travel,Eco Plus,682,2,1,3,3,3,2,15,neutral or dissatisfied
+SRV-80166,Female,Disloyal Customer,34,Personal Travel,Business,334,3,3,2,1,4,4,3,neutral or dissatisfied
+SRV-80167,Female,Loyal Customer,18,Personal Travel,Eco,1772,3,2,3,3,2,3,11,neutral or dissatisfied
+SRV-80168,Male,Disloyal Customer,29,Business travel,Eco,1256,2,2,2,3,2,3,12,neutral or dissatisfied
+SRV-80169,Female,Loyal Customer,31,Business travel,Eco,2207,3,2,2,3,4,4,6,neutral or dissatisfied
+SRV-80170,Male,Disloyal Customer,38,Personal Travel,Eco,1351,2,2,4,3,3,3,20,neutral or dissatisfied
+SRV-80171,Male,Loyal Customer,29,Business travel,Business,2034,3,5,4,3,3,4,9,satisfied
+SRV-80172,Male,Disloyal Customer,18,Personal Travel,Eco,1676,5,2,3,4,4,5,7,neutral or dissatisfied
+SRV-80173,Female,Loyal Customer,18,Business travel,Eco,382,1,2,4,3,3,2,0,neutral or dissatisfied
+SRV-80174,Male,Loyal Customer,33,Personal Travel,Eco,301,3,1,3,2,2,4,30,neutral or dissatisfied
+SRV-80175,Male,Disloyal Customer,18,Business travel,Eco,911,2,1,2,2,2,4,24,neutral or dissatisfied
+SRV-80176,Female,Loyal Customer,28,Personal Travel,Eco,1723,3,4,3,4,3,4,13,neutral or dissatisfied
+SRV-80177,Male,Loyal Customer,41,Business travel,Business,1006,3,2,4,4,4,2,13,neutral or dissatisfied
+SRV-80178,Male,Disloyal Customer,62,Business travel,Eco,3153,4,4,2,2,2,3,28,neutral or dissatisfied
+SRV-80179,Female,Disloyal Customer,51,Business travel,Business,1538,3,5,3,3,4,4,4,satisfied
+SRV-80180,Female,Disloyal Customer,56,Personal Travel,Business,360,2,3,4,3,3,3,6,neutral or dissatisfied
+SRV-80181,Male,Loyal Customer,25,Personal Travel,Eco,683,2,3,3,2,3,3,12,neutral or dissatisfied
+SRV-80182,Male,Loyal Customer,32,Business travel,Eco,1267,4,3,1,1,2,4,9,neutral or dissatisfied
+SRV-80183,Male,Disloyal Customer,60,Business travel,Business,511,2,2,4,4,4,5,24,satisfied
+SRV-80184,Male,Loyal Customer,34,Business travel,Eco Plus,3250,1,3,4,3,3,1,14,neutral or dissatisfied
+SRV-80185,Female,Loyal Customer,32,Business travel,Business,770,3,4,4,3,4,3,16,satisfied
+SRV-80186,Male,Disloyal Customer,38,Personal Travel,Eco,876,1,3,2,1,3,3,20,neutral or dissatisfied
+SRV-80187,Male,Loyal Customer,30,Personal Travel,Eco,274,1,3,2,1,2,4,12,neutral or dissatisfied
+SRV-80188,Female,Loyal Customer,29,Business travel,Eco,839,2,2,2,2,1,3,10,neutral or dissatisfied
+SRV-80189,Female,Disloyal Customer,43,Business travel,Eco,560,2,1,1,3,3,4,3,neutral or dissatisfied
+SRV-80190,Female,Disloyal Customer,50,Personal Travel,Eco,449,3,1,3,1,1,2,3,neutral or dissatisfied
+SRV-80191,Female,Loyal Customer,34,Business travel,Business,758,3,1,4,3,2,2,38,neutral or dissatisfied
+SRV-80192,Female,Disloyal Customer,65,Personal Travel,Eco,874,1,3,3,4,3,3,1,neutral or dissatisfied
+SRV-80193,Female,Loyal Customer,60,Personal Travel,Eco,998,2,4,1,3,3,1,9,neutral or dissatisfied
+SRV-80194,Male,Loyal Customer,18,Business travel,Business,603,3,5,3,3,5,3,0,satisfied
+SRV-80195,Female,Loyal Customer,34,Business travel,Eco,324,2,2,2,3,2,2,9,neutral or dissatisfied
+SRV-80196,Female,Loyal Customer,53,Business travel,Business,1173,3,4,3,4,5,4,75,neutral or dissatisfied
+SRV-80197,Female,Disloyal Customer,56,Personal Travel,Eco,1775,2,2,1,3,3,4,3,neutral or dissatisfied
+SRV-80198,Female,Loyal Customer,39,Business travel,Eco,1178,2,3,1,3,3,2,3,neutral or dissatisfied
+SRV-80199,Female,Loyal Customer,46,Business travel,Eco,1388,2,4,1,2,2,4,12,neutral or dissatisfied
+SRV-80200,Female,Disloyal Customer,48,Business travel,Eco,404,2,2,1,3,2,3,21,neutral or dissatisfied
+SRV-80201,Male,Loyal Customer,38,Personal Travel,Business,364,4,3,4,3,4,4,11,satisfied
+SRV-80202,Male,Loyal Customer,50,Personal Travel,Business,302,3,5,2,4,4,3,18,satisfied
+SRV-80203,Female,Loyal Customer,38,Business travel,Eco Plus,506,1,3,3,5,3,4,10,neutral or dissatisfied
+SRV-80204,Female,Loyal Customer,31,Personal Travel,Eco Plus,513,3,2,2,4,3,4,15,neutral or dissatisfied
+SRV-80205,Female,Loyal Customer,50,Personal Travel,Eco,2358,2,1,3,3,1,3,1,neutral or dissatisfied
+SRV-80206,Male,Disloyal Customer,50,Business travel,Eco,466,3,2,2,3,3,5,6,neutral or dissatisfied
+SRV-80207,Female,Loyal Customer,22,Personal Travel,Eco,458,2,2,4,3,3,3,13,neutral or dissatisfied
+SRV-80208,Female,Disloyal Customer,40,Business travel,Eco Plus,2252,2,3,3,4,2,2,24,neutral or dissatisfied
+SRV-80209,Male,Loyal Customer,26,Personal Travel,Business,1376,5,3,3,3,3,3,4,neutral or dissatisfied
+SRV-80210,Female,Disloyal Customer,60,Business travel,Eco Plus,500,2,3,3,3,1,3,6,neutral or dissatisfied
+SRV-80211,Male,Disloyal Customer,48,Personal Travel,Eco,734,3,2,2,2,3,3,3,neutral or dissatisfied
+SRV-80212,Male,Loyal Customer,39,Personal Travel,Business,4068,5,5,3,3,2,3,4,satisfied
+SRV-80213,Female,Disloyal Customer,49,Business travel,Eco,1719,4,2,2,3,3,2,16,neutral or dissatisfied
+SRV-80214,Male,Loyal Customer,41,Personal Travel,Business,585,3,5,5,4,3,3,13,satisfied
+SRV-80215,Female,Loyal Customer,40,Business travel,Eco,1495,4,1,2,3,3,3,0,neutral or dissatisfied
+SRV-80216,Male,Loyal Customer,39,Business travel,Business,2291,4,5,4,3,2,3,16,satisfied
+SRV-80217,Male,Loyal Customer,33,Personal Travel,Business,477,1,2,5,4,3,4,7,neutral or dissatisfied
+SRV-80218,Female,Loyal Customer,21,Personal Travel,Business,204,2,3,3,4,3,3,38,neutral or dissatisfied
+SRV-80219,Female,Loyal Customer,46,Business travel,Eco,1411,1,3,2,1,3,2,35,neutral or dissatisfied
+SRV-80220,Female,Loyal Customer,35,Personal Travel,Eco Plus,892,2,2,3,3,1,4,5,neutral or dissatisfied
+SRV-80221,Female,Disloyal Customer,27,Business travel,Eco Plus,500,2,3,2,5,3,1,12,neutral or dissatisfied
+SRV-80222,Female,Disloyal Customer,34,Personal Travel,Eco,540,3,2,3,3,3,3,4,neutral or dissatisfied
+SRV-80223,Male,Loyal Customer,31,Business travel,Eco,666,3,2,1,2,3,3,12,neutral or dissatisfied
+SRV-80224,Male,Loyal Customer,31,Business travel,Business,406,5,3,5,3,2,4,6,satisfied
+SRV-80225,Male,Loyal Customer,50,Business travel,Eco,284,1,3,2,1,3,2,4,neutral or dissatisfied
+SRV-80226,Female,Loyal Customer,41,Personal Travel,Business,1225,2,4,3,5,5,1,13,neutral or dissatisfied
+SRV-80227,Male,Disloyal Customer,24,Personal Travel,Eco,2358,3,1,3,3,1,1,2,neutral or dissatisfied
+SRV-80228,Female,Loyal Customer,22,Personal Travel,Eco,504,4,2,2,3,1,3,20,neutral or dissatisfied
+SRV-80229,Female,Loyal Customer,61,Business travel,Eco Plus,2610,1,1,4,3,4,2,0,neutral or dissatisfied
+SRV-80230,Female,Disloyal Customer,18,Business travel,Eco,421,1,1,2,2,3,3,23,neutral or dissatisfied
+SRV-80231,Male,Loyal Customer,71,Personal Travel,Eco,2287,2,3,2,2,1,5,18,neutral or dissatisfied
+SRV-80232,Female,Loyal Customer,32,Business travel,Eco Plus,589,2,1,4,3,2,4,9,neutral or dissatisfied
+SRV-80233,Female,Loyal Customer,18,Personal Travel,Eco,664,2,1,2,2,4,3,19,neutral or dissatisfied
+SRV-80234,Male,Loyal Customer,30,Personal Travel,Eco,1015,3,1,4,2,3,4,57,neutral or dissatisfied
+SRV-80235,Female,Loyal Customer,27,Personal Travel,Eco,2158,3,4,1,2,5,4,0,neutral or dissatisfied
+SRV-80236,Female,Loyal Customer,41,Personal Travel,Business,1517,2,5,3,3,5,3,43,neutral or dissatisfied
+SRV-80237,Female,Loyal Customer,65,Business travel,Eco,275,2,3,2,2,1,2,7,neutral or dissatisfied
+SRV-80238,Male,Disloyal Customer,40,Business travel,Business,641,3,2,4,4,2,3,0,neutral or dissatisfied
+SRV-80239,Male,Disloyal Customer,48,Business travel,Business,311,3,2,3,4,5,4,2,satisfied
+SRV-80240,Male,Loyal Customer,30,Business travel,Business,864,5,2,1,2,1,3,6,neutral or dissatisfied
+SRV-80241,Female,Loyal Customer,61,Business travel,Business,1478,2,3,5,3,3,2,6,neutral or dissatisfied
+SRV-80242,Male,Loyal Customer,33,Personal Travel,Eco,3090,1,4,3,4,2,3,4,neutral or dissatisfied
+SRV-80243,Male,Disloyal Customer,43,Personal Travel,Eco Plus,1414,1,1,2,3,4,4,21,neutral or dissatisfied
+SRV-80244,Female,Disloyal Customer,55,Personal Travel,Eco,1209,2,3,2,4,1,3,15,neutral or dissatisfied
+SRV-80245,Female,Loyal Customer,49,Personal Travel,Eco,297,2,1,2,2,3,2,7,neutral or dissatisfied
+SRV-80246,Male,Disloyal Customer,32,Personal Travel,Eco,3711,1,2,2,2,4,5,1,neutral or dissatisfied
+SRV-80247,Female,Loyal Customer,55,Business travel,Eco,704,1,4,2,2,4,3,0,neutral or dissatisfied
+SRV-80248,Female,Loyal Customer,56,Business travel,Eco,2537,2,3,4,1,3,2,3,neutral or dissatisfied
+SRV-80249,Male,Loyal Customer,18,Business travel,Eco,520,1,3,1,3,2,4,1,neutral or dissatisfied
+SRV-80250,Female,Loyal Customer,33,Business travel,Eco Plus,639,1,3,1,2,2,3,3,neutral or dissatisfied
+SRV-80251,Male,Loyal Customer,41,Personal Travel,Eco,282,1,2,3,2,2,5,14,neutral or dissatisfied
+SRV-80252,Female,Disloyal Customer,62,Personal Travel,Eco,548,3,2,4,2,2,3,20,neutral or dissatisfied
+SRV-80253,Male,Loyal Customer,34,Business travel,Business,1686,4,4,4,2,4,3,9,satisfied
+SRV-80254,Male,Disloyal Customer,34,Personal Travel,Eco Plus,226,2,3,2,5,4,3,4,neutral or dissatisfied
+SRV-80255,Male,Loyal Customer,48,Business travel,Eco Plus,645,2,3,3,3,3,4,5,neutral or dissatisfied
+SRV-80256,Male,Loyal Customer,56,Business travel,Business,1036,2,3,3,4,2,4,14,neutral or dissatisfied
+SRV-80257,Male,Loyal Customer,22,Personal Travel,Eco,1616,2,3,1,3,5,4,2,neutral or dissatisfied
+SRV-80258,Female,Loyal Customer,49,Business travel,Eco,1247,1,3,1,3,2,3,4,neutral or dissatisfied
+SRV-80259,Male,Loyal Customer,25,Business travel,Eco Plus,4941,1,2,1,2,5,4,18,neutral or dissatisfied
+SRV-80260,Female,Loyal Customer,19,Personal Travel,Business,495,2,2,3,3,2,5,13,neutral or dissatisfied
+SRV-80261,Female,Loyal Customer,25,Personal Travel,Eco,1153,3,3,3,3,3,2,2,neutral or dissatisfied
+SRV-80262,Male,Loyal Customer,18,Business travel,Eco Plus,2422,2,3,2,2,2,4,15,neutral or dissatisfied
+SRV-80263,Male,Loyal Customer,26,Business travel,Business,975,3,1,3,3,4,2,24,neutral or dissatisfied
+SRV-80264,Female,Loyal Customer,45,Personal Travel,Eco,3083,1,1,2,3,2,4,24,neutral or dissatisfied
+SRV-80265,Female,Loyal Customer,44,Personal Travel,Business,477,4,3,4,4,2,3,4,neutral or dissatisfied
+SRV-80266,Male,Loyal Customer,18,Business travel,Business,390,4,4,2,2,4,4,39,neutral or dissatisfied
+SRV-80267,Female,Loyal Customer,24,Business travel,Eco,1524,2,1,1,2,3,3,6,neutral or dissatisfied
+SRV-80268,Female,Loyal Customer,33,Business travel,Business,236,3,4,3,3,4,4,1,satisfied
+SRV-80269,Female,Loyal Customer,33,Business travel,Business,646,3,3,2,3,2,4,26,neutral or dissatisfied
+SRV-80270,Male,Loyal Customer,40,Personal Travel,Eco,351,2,2,2,2,3,3,4,neutral or dissatisfied
+SRV-80271,Female,Loyal Customer,42,Business travel,Business,695,2,3,3,2,4,5,0,neutral or dissatisfied
+SRV-80272,Female,Loyal Customer,52,Personal Travel,Eco,690,4,3,2,1,3,4,9,neutral or dissatisfied
+SRV-80273,Male,Loyal Customer,21,Business travel,Business,1993,3,3,3,3,4,2,2,neutral or dissatisfied
+SRV-80274,Male,Loyal Customer,28,Personal Travel,Eco,491,1,4,1,3,2,2,16,neutral or dissatisfied
+SRV-80275,Male,Loyal Customer,30,Personal Travel,Business,304,3,3,3,3,5,3,8,neutral or dissatisfied
+SRV-80276,Male,Disloyal Customer,18,Business travel,Business,360,3,3,4,4,4,5,10,satisfied
+SRV-80277,Male,Loyal Customer,23,Personal Travel,Business,624,4,3,2,5,3,4,13,satisfied
+SRV-80278,Female,Loyal Customer,25,Business travel,Eco Plus,642,2,3,3,3,2,3,2,neutral or dissatisfied
+SRV-80279,Male,Disloyal Customer,29,Personal Travel,Eco Plus,1514,2,3,4,1,3,4,12,neutral or dissatisfied
+SRV-80280,Female,Loyal Customer,36,Personal Travel,Eco,3550,2,3,4,1,4,5,6,neutral or dissatisfied
+SRV-80281,Male,Loyal Customer,21,Business travel,Eco,2180,1,4,5,3,2,3,36,neutral or dissatisfied
+SRV-80282,Male,Disloyal Customer,49,Business travel,Business,499,2,3,1,5,1,2,13,neutral or dissatisfied
+SRV-80283,Male,Loyal Customer,42,Personal Travel,Eco,4091,2,3,1,3,2,4,14,neutral or dissatisfied
+SRV-80284,Female,Loyal Customer,40,Business travel,Business,280,3,2,3,3,4,4,6,neutral or dissatisfied
+SRV-80285,Female,Disloyal Customer,37,Personal Travel,Eco,2859,4,3,3,3,4,2,45,neutral or dissatisfied
+SRV-80286,Male,Loyal Customer,36,Business travel,Eco,235,2,2,2,2,3,4,15,neutral or dissatisfied
+SRV-80287,Female,Disloyal Customer,60,Business travel,Business,1058,3,2,1,3,3,3,13,neutral or dissatisfied
+SRV-80288,Male,Loyal Customer,50,Business travel,Business,1435,1,1,3,5,3,3,8,neutral or dissatisfied
+SRV-80289,Male,Loyal Customer,43,Business travel,Eco,977,3,1,1,3,1,3,7,neutral or dissatisfied
+SRV-80290,Female,Loyal Customer,34,Business travel,Business,943,2,5,4,4,3,3,2,satisfied
+SRV-80291,Female,Loyal Customer,52,Business travel,Business,1028,1,3,2,2,3,5,3,neutral or dissatisfied
+SRV-80292,Male,Loyal Customer,68,Business travel,Eco Plus,1415,2,2,1,3,4,5,9,neutral or dissatisfied
+SRV-80293,Male,Loyal Customer,38,Business travel,Business,1380,1,4,4,4,3,2,9,neutral or dissatisfied
+SRV-80294,Female,Loyal Customer,29,Business travel,Eco,1158,1,3,2,3,1,3,3,neutral or dissatisfied
+SRV-80295,Female,Disloyal Customer,54,Personal Travel,Business,1633,2,4,4,3,4,1,4,neutral or dissatisfied
+SRV-80296,Male,Loyal Customer,47,Business travel,Business,2324,3,2,3,3,3,2,25,neutral or dissatisfied
+SRV-80297,Female,Loyal Customer,21,Business travel,Eco Plus,759,1,1,3,2,4,4,2,neutral or dissatisfied
+SRV-80298,Male,Disloyal Customer,42,Business travel,Business,3864,2,3,3,4,3,4,0,neutral or dissatisfied
+SRV-80299,Female,Loyal Customer,54,Business travel,Eco,2327,1,4,3,2,3,4,4,neutral or dissatisfied
+SRV-80300,Female,Loyal Customer,36,Personal Travel,Eco,1790,2,3,2,2,3,2,2,neutral or dissatisfied
+SRV-80301,Female,Loyal Customer,19,Business travel,Eco,1236,4,3,3,4,3,2,0,neutral or dissatisfied
+SRV-80302,Male,Disloyal Customer,19,Business travel,Eco Plus,387,2,1,1,4,5,3,6,neutral or dissatisfied
+SRV-80303,Male,Loyal Customer,39,Personal Travel,Business,330,2,3,1,3,4,2,5,neutral or dissatisfied
+SRV-80304,Male,Loyal Customer,30,Business travel,Eco Plus,428,2,3,1,2,4,3,19,neutral or dissatisfied
+SRV-80305,Female,Loyal Customer,26,Personal Travel,Eco,815,4,3,3,5,5,4,3,neutral or dissatisfied
+SRV-80306,Female,Disloyal Customer,43,Business travel,Eco Plus,944,3,3,1,2,2,2,6,neutral or dissatisfied
+SRV-80307,Male,Loyal Customer,43,Business travel,Eco Plus,1705,2,1,2,2,3,2,11,neutral or dissatisfied
+SRV-80308,Female,Loyal Customer,27,Business travel,Eco,2088,1,1,2,4,2,3,0,neutral or dissatisfied
+SRV-80309,Female,Loyal Customer,30,Personal Travel,Business,2034,3,2,4,3,5,4,9,satisfied
+SRV-80310,Male,Loyal Customer,27,Business travel,Eco,3887,2,1,2,1,4,3,41,neutral or dissatisfied
+SRV-80311,Male,Loyal Customer,40,Personal Travel,Eco,858,2,3,3,2,2,2,6,neutral or dissatisfied
+SRV-80312,Female,Loyal Customer,34,Personal Travel,Eco Plus,1373,4,2,2,4,4,2,26,neutral or dissatisfied
+SRV-80313,Female,Loyal Customer,39,Personal Travel,Eco,900,4,3,3,2,3,3,12,neutral or dissatisfied
+SRV-80314,Female,Disloyal Customer,41,Personal Travel,Business,1208,2,2,1,4,4,3,24,neutral or dissatisfied
+SRV-80315,Male,Loyal Customer,33,Business travel,Business,2895,3,5,4,4,2,3,22,satisfied
+SRV-80316,Male,Disloyal Customer,32,Business travel,Business,1604,3,4,3,3,4,3,28,neutral or dissatisfied
+SRV-80317,Male,Loyal Customer,21,Business travel,Eco Plus,582,3,5,2,2,3,5,12,neutral or dissatisfied
+SRV-80318,Female,Loyal Customer,27,Business travel,Business,1774,3,2,2,3,3,5,7,neutral or dissatisfied
+SRV-80319,Female,Loyal Customer,25,Business travel,Business,2730,1,4,1,3,4,2,7,neutral or dissatisfied
+SRV-80320,Male,Loyal Customer,25,Business travel,Business,412,3,3,2,2,2,5,9,neutral or dissatisfied
+SRV-80321,Male,Loyal Customer,44,Personal Travel,Business,1799,1,3,4,5,3,4,1,neutral or dissatisfied
+SRV-80322,Male,Loyal Customer,27,Business travel,Eco,1311,1,2,3,3,1,5,2,neutral or dissatisfied
+SRV-80323,Female,Loyal Customer,35,Personal Travel,Business,2326,3,2,3,4,3,5,44,neutral or dissatisfied
+SRV-80324,Male,Disloyal Customer,47,Business travel,Eco,756,1,3,1,4,2,3,11,neutral or dissatisfied
+SRV-80325,Male,Disloyal Customer,18,Personal Travel,Eco,401,4,2,2,1,3,4,1,neutral or dissatisfied
+SRV-80326,Female,Loyal Customer,20,Business travel,Business,700,4,2,5,4,4,4,23,satisfied
+SRV-80327,Female,Loyal Customer,18,Business travel,Eco,2521,2,3,2,3,3,4,1,neutral or dissatisfied
+SRV-80328,Female,Loyal Customer,22,Personal Travel,Eco Plus,1825,2,1,4,3,1,4,0,neutral or dissatisfied
+SRV-80329,Female,Loyal Customer,48,Business travel,Eco,1107,2,2,1,3,1,4,15,neutral or dissatisfied
+SRV-80330,Male,Loyal Customer,44,Business travel,Eco,943,1,2,3,1,2,4,31,neutral or dissatisfied
+SRV-80331,Male,Loyal Customer,43,Business travel,Business,548,3,3,4,4,4,2,16,neutral or dissatisfied
+SRV-80332,Female,Loyal Customer,67,Business travel,Eco,1286,3,2,2,3,3,2,14,neutral or dissatisfied
+SRV-80333,Male,Loyal Customer,41,Personal Travel,Eco,364,1,1,4,1,3,2,39,neutral or dissatisfied
+SRV-80334,Male,Loyal Customer,40,Business travel,Business,536,3,2,3,4,1,4,14,neutral or dissatisfied
+SRV-80335,Female,Disloyal Customer,44,Personal Travel,Eco,1555,2,2,3,2,4,3,3,neutral or dissatisfied
+SRV-80336,Female,Loyal Customer,31,Business travel,Eco,2377,2,2,2,3,3,5,10,neutral or dissatisfied
+SRV-80337,Female,Loyal Customer,30,Personal Travel,Eco,1445,1,1,1,2,1,4,19,neutral or dissatisfied
+SRV-80338,Male,Loyal Customer,27,Business travel,Eco Plus,2360,4,2,1,1,2,4,20,neutral or dissatisfied
+SRV-80339,Male,Loyal Customer,36,Business travel,Eco Plus,4742,2,2,2,4,4,3,21,neutral or dissatisfied
+SRV-80340,Male,Loyal Customer,33,Personal Travel,Business,818,3,4,5,3,2,2,3,neutral or dissatisfied
+SRV-80341,Female,Loyal Customer,21,Personal Travel,Eco,366,2,2,1,4,3,4,22,neutral or dissatisfied
+SRV-80342,Female,Loyal Customer,40,Personal Travel,Eco,227,2,3,3,3,4,3,10,neutral or dissatisfied
+SRV-80343,Female,Disloyal Customer,35,Business travel,Business,383,3,5,3,5,3,2,2,satisfied
+SRV-80344,Male,Disloyal Customer,51,Business travel,Eco,1416,2,3,2,2,3,2,13,neutral or dissatisfied
+SRV-80345,Female,Disloyal Customer,32,Personal Travel,Eco,2034,1,4,2,3,3,3,4,neutral or dissatisfied
+SRV-80346,Male,Loyal Customer,21,Business travel,Eco,592,1,2,3,3,2,2,2,neutral or dissatisfied
+SRV-80347,Female,Loyal Customer,43,Business travel,Eco,651,1,2,3,2,4,3,12,neutral or dissatisfied
+SRV-80348,Male,Loyal Customer,58,Business travel,Eco,1650,1,2,2,4,4,2,0,neutral or dissatisfied
+SRV-80349,Female,Disloyal Customer,47,Business travel,Business,1084,3,4,4,4,2,3,7,neutral or dissatisfied
+SRV-80350,Male,Loyal Customer,42,Business travel,Eco Plus,6939,2,2,2,3,4,3,3,neutral or dissatisfied
+SRV-80351,Female,Loyal Customer,39,Business travel,Business,1584,2,4,3,3,2,2,8,neutral or dissatisfied
+SRV-80352,Male,Loyal Customer,40,Personal Travel,Business,857,2,3,2,3,4,5,1,neutral or dissatisfied
+SRV-80353,Female,Disloyal Customer,46,Business travel,Business,934,2,5,4,4,2,2,13,neutral or dissatisfied
+SRV-80354,Male,Loyal Customer,39,Business travel,Eco,275,4,3,3,3,4,4,2,neutral or dissatisfied
+SRV-80355,Male,Loyal Customer,50,Business travel,Eco,2437,3,3,4,4,2,3,0,neutral or dissatisfied
+SRV-80356,Male,Loyal Customer,18,Business travel,Eco Plus,1314,3,2,2,4,3,3,4,neutral or dissatisfied
+SRV-80357,Female,Disloyal Customer,29,Business travel,Business,2159,1,3,2,4,3,3,1,neutral or dissatisfied
+SRV-80358,Male,Disloyal Customer,36,Business travel,Business,1044,2,4,5,4,3,2,6,neutral or dissatisfied
+SRV-80359,Female,Loyal Customer,43,Business travel,Eco Plus,238,1,2,1,3,3,4,0,neutral or dissatisfied
+SRV-80360,Male,Loyal Customer,23,Business travel,Eco,915,3,1,1,3,3,4,3,neutral or dissatisfied
+SRV-80361,Male,Loyal Customer,31,Business travel,Business,361,3,2,3,3,4,3,0,neutral or dissatisfied
+SRV-80362,Female,Disloyal Customer,49,Business travel,Eco,307,2,2,3,3,2,2,2,neutral or dissatisfied
+SRV-80363,Male,Loyal Customer,33,Business travel,Eco Plus,1626,2,4,3,3,2,3,11,neutral or dissatisfied
+SRV-80364,Female,Loyal Customer,32,Business travel,Business,2278,2,2,3,4,4,5,40,neutral or dissatisfied
+SRV-80365,Male,Loyal Customer,46,Personal Travel,Eco,511,3,2,3,3,3,3,1,neutral or dissatisfied
+SRV-80366,Male,Loyal Customer,34,Business travel,Eco,1249,3,3,2,3,2,4,4,neutral or dissatisfied
+SRV-80367,Male,Loyal Customer,30,Personal Travel,Eco Plus,5823,2,3,3,3,4,2,21,neutral or dissatisfied
+SRV-80368,Female,Disloyal Customer,41,Business travel,Eco,4256,1,2,4,3,3,4,5,neutral or dissatisfied
+SRV-80369,Female,Loyal Customer,18,Business travel,Eco,328,3,2,1,2,3,4,18,neutral or dissatisfied
+SRV-80370,Male,Disloyal Customer,26,Business travel,Eco,3052,3,3,1,2,3,2,13,neutral or dissatisfied
+SRV-80371,Male,Loyal Customer,30,Business travel,Eco,1187,3,2,2,4,3,3,0,neutral or dissatisfied
+SRV-80372,Female,Disloyal Customer,35,Business travel,Business,726,1,5,1,4,3,2,1,neutral or dissatisfied
+SRV-80373,Male,Loyal Customer,36,Business travel,Eco,282,3,3,2,1,2,3,16,neutral or dissatisfied
+SRV-80374,Female,Loyal Customer,18,Business travel,Eco Plus,2320,3,3,1,2,4,5,0,neutral or dissatisfied
+SRV-80375,Male,Loyal Customer,41,Business travel,Business,4163,3,4,2,2,2,3,2,neutral or dissatisfied
+SRV-80376,Male,Disloyal Customer,42,Personal Travel,Eco Plus,738,2,4,4,3,4,4,49,neutral or dissatisfied
+SRV-80377,Female,Loyal Customer,58,Personal Travel,Eco,425,2,4,2,3,2,3,7,neutral or dissatisfied
+SRV-80378,Female,Loyal Customer,33,Business travel,Eco,1018,3,3,3,4,3,2,7,neutral or dissatisfied
+SRV-80379,Female,Loyal Customer,45,Business travel,Eco Plus,1906,2,3,2,3,2,1,18,neutral or dissatisfied
+SRV-80380,Male,Loyal Customer,45,Business travel,Eco,397,3,4,3,3,3,4,3,neutral or dissatisfied
+SRV-80381,Female,Loyal Customer,63,Business travel,Eco,744,2,3,3,2,2,3,11,neutral or dissatisfied
+SRV-80382,Male,Loyal Customer,34,Business travel,Eco,720,3,2,1,3,4,4,13,neutral or dissatisfied
+SRV-80383,Male,Loyal Customer,18,Personal Travel,Eco,2005,1,2,3,2,3,4,7,neutral or dissatisfied
+SRV-80384,Male,Loyal Customer,25,Personal Travel,Business,842,3,1,4,2,3,3,5,neutral or dissatisfied
+SRV-80385,Male,Loyal Customer,35,Personal Travel,Eco,495,1,1,2,1,2,4,4,neutral or dissatisfied
+SRV-80386,Male,Loyal Customer,34,Business travel,Eco Plus,758,1,4,3,2,2,2,1,neutral or dissatisfied
+SRV-80387,Female,Loyal Customer,31,Personal Travel,Eco,487,3,3,2,2,5,2,11,neutral or dissatisfied
+SRV-80388,Male,Disloyal Customer,22,Business travel,Eco,1844,1,4,4,3,3,4,0,neutral or dissatisfied
+SRV-80389,Male,Disloyal Customer,43,Personal Travel,Business,2807,2,4,3,4,3,3,0,neutral or dissatisfied
+SRV-80390,Female,Loyal Customer,18,Personal Travel,Eco,718,2,2,2,2,2,4,12,neutral or dissatisfied
+SRV-80391,Female,Disloyal Customer,65,Business travel,Eco,1776,3,3,3,3,2,4,21,neutral or dissatisfied
+SRV-80392,Male,Disloyal Customer,29,Business travel,Eco,690,1,1,2,4,3,3,45,neutral or dissatisfied
+SRV-80393,Female,Loyal Customer,20,Personal Travel,Business,1407,3,3,5,3,3,4,2,satisfied
+SRV-80394,Male,Loyal Customer,46,Business travel,Eco,3396,4,3,3,2,4,4,8,neutral or dissatisfied
+SRV-80395,Male,Loyal Customer,22,Business travel,Eco,805,2,2,5,2,3,2,19,neutral or dissatisfied
+SRV-80396,Female,Loyal Customer,19,Business travel,Business,1176,4,4,3,3,2,2,14,neutral or dissatisfied
+SRV-80397,Female,Loyal Customer,28,Business travel,Eco,3374,3,1,3,3,1,2,1,neutral or dissatisfied
+SRV-80398,Male,Loyal Customer,56,Business travel,Eco,414,5,2,1,3,2,3,8,neutral or dissatisfied
+SRV-80399,Female,Loyal Customer,50,Personal Travel,Business,684,3,4,1,3,3,3,6,neutral or dissatisfied
+SRV-80400,Female,Loyal Customer,45,Personal Travel,Eco,1652,3,2,2,3,3,1,6,neutral or dissatisfied
+SRV-80401,Female,Loyal Customer,20,Business travel,Eco Plus,226,3,2,2,2,4,1,11,neutral or dissatisfied
+SRV-80402,Female,Loyal Customer,25,Business travel,Business,301,3,3,1,4,5,3,4,neutral or dissatisfied
+SRV-80403,Male,Loyal Customer,59,Personal Travel,Business,2486,1,4,3,4,1,4,2,neutral or dissatisfied
+SRV-80404,Male,Disloyal Customer,35,Personal Travel,Business,1972,3,3,4,4,3,3,16,neutral or dissatisfied
+SRV-80405,Male,Loyal Customer,34,Personal Travel,Business,2445,3,3,1,3,2,4,3,neutral or dissatisfied
+SRV-80406,Female,Disloyal Customer,32,Business travel,Eco,365,2,1,2,3,2,5,22,neutral or dissatisfied
+SRV-80407,Male,Loyal Customer,27,Business travel,Eco,3718,2,2,5,1,2,3,33,neutral or dissatisfied
+SRV-80408,Female,Loyal Customer,38,Personal Travel,Eco Plus,1574,2,1,5,3,4,4,10,neutral or dissatisfied
+SRV-80409,Male,Loyal Customer,31,Personal Travel,Eco,4410,3,2,3,2,3,2,22,neutral or dissatisfied
+SRV-80410,Male,Loyal Customer,18,Personal Travel,Eco,622,5,1,3,1,1,4,7,neutral or dissatisfied
+SRV-80411,Male,Loyal Customer,41,Personal Travel,Business,584,3,5,3,3,4,3,6,satisfied
+SRV-80412,Male,Loyal Customer,18,Business travel,Business,538,1,3,4,4,3,3,25,neutral or dissatisfied
+SRV-80413,Female,Loyal Customer,34,Business travel,Business,1010,2,5,3,4,2,3,12,neutral or dissatisfied
+SRV-80414,Male,Loyal Customer,25,Business travel,Business,296,1,3,4,4,4,3,3,neutral or dissatisfied
+SRV-80415,Female,Disloyal Customer,54,Personal Travel,Business,682,5,3,4,5,4,2,17,satisfied
+SRV-80416,Female,Disloyal Customer,26,Business travel,Business,1016,1,5,3,4,2,3,13,neutral or dissatisfied
+SRV-80417,Female,Loyal Customer,38,Personal Travel,Business,771,3,4,4,3,3,4,8,satisfied
+SRV-80418,Male,Disloyal Customer,32,Personal Travel,Eco,304,2,2,2,3,2,3,24,neutral or dissatisfied
+SRV-80419,Female,Disloyal Customer,30,Business travel,Eco,1654,2,2,2,3,3,2,0,neutral or dissatisfied
+SRV-80420,Female,Loyal Customer,19,Business travel,Eco,3927,2,1,4,3,2,1,23,neutral or dissatisfied
+SRV-80421,Female,Loyal Customer,35,Business travel,Eco,4026,1,1,2,3,3,2,7,neutral or dissatisfied
+SRV-80422,Male,Disloyal Customer,50,Business travel,Business,460,4,3,3,5,4,2,19,satisfied
+SRV-80423,Male,Disloyal Customer,46,Personal Travel,Eco Plus,620,1,2,1,2,3,4,12,neutral or dissatisfied
+SRV-80424,Male,Loyal Customer,41,Personal Travel,Eco,3784,3,2,3,3,4,3,10,neutral or dissatisfied
+SRV-80425,Male,Loyal Customer,60,Business travel,Eco,1392,3,3,2,3,3,5,1,neutral or dissatisfied
+SRV-80426,Male,Loyal Customer,45,Business travel,Business,780,1,5,4,4,4,5,7,satisfied
+SRV-80427,Female,Loyal Customer,36,Business travel,Eco,1892,5,3,3,2,4,4,3,neutral or dissatisfied
+SRV-80428,Male,Loyal Customer,70,Personal Travel,Eco Plus,3095,2,3,1,2,3,4,13,neutral or dissatisfied
+SRV-80429,Female,Disloyal Customer,20,Personal Travel,Eco Plus,3013,2,2,2,5,1,3,11,neutral or dissatisfied
+SRV-80430,Male,Loyal Customer,56,Business travel,Business,2044,2,4,5,4,3,4,32,neutral or dissatisfied
+SRV-80431,Male,Disloyal Customer,40,Personal Travel,Business,3075,4,3,3,2,2,2,25,neutral or dissatisfied
+SRV-80432,Female,Loyal Customer,37,Business travel,Business,8183,1,2,2,4,3,4,7,neutral or dissatisfied
+SRV-80433,Male,Loyal Customer,35,Business travel,Business,510,2,2,3,5,3,3,1,neutral or dissatisfied
+SRV-80434,Female,Loyal Customer,60,Business travel,Eco,3119,3,2,1,3,3,2,1,neutral or dissatisfied
+SRV-80435,Female,Loyal Customer,18,Business travel,Business,2569,5,1,3,3,3,4,2,neutral or dissatisfied
+SRV-80436,Female,Loyal Customer,38,Business travel,Business,404,3,3,4,4,2,3,3,neutral or dissatisfied
+SRV-80437,Female,Loyal Customer,55,Business travel,Eco Plus,1252,1,2,3,2,2,3,1,neutral or dissatisfied
+SRV-80438,Male,Loyal Customer,23,Business travel,Business,1807,1,3,2,4,4,4,7,neutral or dissatisfied
+SRV-80439,Male,Loyal Customer,44,Business travel,Business,1382,4,3,2,4,1,3,10,neutral or dissatisfied
+SRV-80440,Male,Disloyal Customer,33,Business travel,Eco,1725,2,2,2,4,3,5,55,neutral or dissatisfied
+SRV-80441,Male,Disloyal Customer,46,Business travel,Business,2337,2,3,4,3,5,4,10,satisfied
+SRV-80442,Male,Disloyal Customer,65,Business travel,Eco,235,3,5,1,2,2,3,49,neutral or dissatisfied
+SRV-80443,Male,Disloyal Customer,57,Personal Travel,Business,2343,3,2,3,5,3,4,10,neutral or dissatisfied
+SRV-80444,Female,Disloyal Customer,35,Personal Travel,Eco,535,1,2,1,4,3,3,2,neutral or dissatisfied
+SRV-80445,Male,Loyal Customer,50,Personal Travel,Business,516,3,5,3,3,2,4,0,neutral or dissatisfied
+SRV-80446,Male,Loyal Customer,37,Personal Travel,Eco,1057,2,4,2,4,3,4,4,neutral or dissatisfied
+SRV-80447,Male,Loyal Customer,51,Personal Travel,Eco,305,1,3,4,3,1,4,5,neutral or dissatisfied
+SRV-80448,Female,Disloyal Customer,27,Business travel,Eco Plus,2234,1,3,2,3,1,2,17,neutral or dissatisfied
+SRV-80449,Female,Disloyal Customer,42,Business travel,Eco Plus,626,1,2,4,1,1,3,1,neutral or dissatisfied
+SRV-80450,Male,Loyal Customer,35,Personal Travel,Eco,423,2,4,2,1,2,3,11,neutral or dissatisfied
+SRV-80451,Female,Loyal Customer,25,Personal Travel,Business,237,5,4,3,3,1,3,17,neutral or dissatisfied
+SRV-80452,Female,Loyal Customer,42,Personal Travel,Business,400,4,2,5,4,4,4,24,satisfied
+SRV-80453,Male,Disloyal Customer,44,Business travel,Eco,631,2,3,2,3,2,4,2,neutral or dissatisfied
+SRV-80454,Male,Disloyal Customer,33,Personal Travel,Eco Plus,3528,1,2,3,3,4,2,28,neutral or dissatisfied
+SRV-80455,Male,Disloyal Customer,39,Personal Travel,Business,1007,3,3,4,3,4,5,12,satisfied
+SRV-80456,Female,Disloyal Customer,41,Business travel,Eco,4597,4,2,1,2,3,4,4,neutral or dissatisfied
+SRV-80457,Female,Loyal Customer,18,Business travel,Eco,1259,1,1,2,1,1,5,33,neutral or dissatisfied
+SRV-80458,Male,Loyal Customer,45,Business travel,Eco Plus,1474,2,3,2,3,3,3,0,neutral or dissatisfied
+SRV-80459,Female,Loyal Customer,22,Personal Travel,Business,814,2,5,3,2,3,3,6,neutral or dissatisfied
+SRV-80460,Female,Loyal Customer,38,Personal Travel,Eco,468,2,3,1,2,4,3,2,neutral or dissatisfied
+SRV-80461,Male,Loyal Customer,21,Business travel,Eco Plus,1236,2,4,3,3,4,3,14,neutral or dissatisfied
+SRV-80462,Female,Loyal Customer,59,Business travel,Eco,409,2,3,3,3,3,3,1,neutral or dissatisfied
+SRV-80463,Female,Loyal Customer,49,Personal Travel,Business,3457,2,4,2,3,1,3,1,neutral or dissatisfied
+SRV-80464,Female,Loyal Customer,49,Business travel,Business,532,4,4,3,3,2,3,7,neutral or dissatisfied
+SRV-80465,Male,Loyal Customer,33,Business travel,Eco,1680,3,3,2,2,2,2,6,neutral or dissatisfied
+SRV-80466,Male,Loyal Customer,39,Personal Travel,Eco,705,2,1,1,2,2,1,10,neutral or dissatisfied
+SRV-80467,Male,Loyal Customer,34,Business travel,Business,1810,1,3,3,4,3,3,51,neutral or dissatisfied
+SRV-80468,Male,Disloyal Customer,18,Personal Travel,Eco Plus,992,1,2,3,1,3,3,18,neutral or dissatisfied
+SRV-80469,Female,Loyal Customer,39,Personal Travel,Eco,4162,3,2,2,2,2,2,2,neutral or dissatisfied
+SRV-80470,Male,Loyal Customer,39,Personal Travel,Business,900,2,4,2,1,3,4,14,neutral or dissatisfied
+SRV-80471,Female,Loyal Customer,23,Personal Travel,Eco,510,2,1,2,4,3,4,53,neutral or dissatisfied
+SRV-80472,Male,Loyal Customer,30,Business travel,Eco,5170,3,3,4,4,3,5,2,neutral or dissatisfied
+SRV-80473,Female,Loyal Customer,56,Business travel,Eco Plus,239,3,3,3,4,3,4,43,neutral or dissatisfied
+SRV-80474,Female,Disloyal Customer,50,Business travel,Eco,1169,2,2,3,2,3,3,2,neutral or dissatisfied
+SRV-80475,Male,Loyal Customer,29,Personal Travel,Business,735,3,3,2,3,2,3,0,neutral or dissatisfied
+SRV-80476,Male,Loyal Customer,18,Personal Travel,Eco Plus,1738,2,2,3,3,4,3,8,neutral or dissatisfied
+SRV-80477,Female,Loyal Customer,47,Business travel,Eco,452,3,4,1,3,3,3,1,neutral or dissatisfied
+SRV-80478,Female,Disloyal Customer,32,Personal Travel,Eco,456,1,1,2,2,4,2,57,neutral or dissatisfied
+SRV-80479,Male,Loyal Customer,39,Personal Travel,Business,396,5,2,3,3,4,3,3,neutral or dissatisfied
+SRV-80480,Male,Disloyal Customer,51,Business travel,Eco,1466,2,3,2,2,3,5,12,neutral or dissatisfied
+SRV-80481,Female,Loyal Customer,35,Business travel,Eco,398,2,2,3,1,2,3,14,neutral or dissatisfied
+SRV-80482,Female,Loyal Customer,39,Personal Travel,Eco,1990,1,3,2,3,3,3,27,neutral or dissatisfied
+SRV-80483,Male,Loyal Customer,37,Business travel,Eco,858,5,2,2,3,2,3,6,neutral or dissatisfied
+SRV-80484,Female,Disloyal Customer,34,Business travel,Business,684,1,2,3,3,4,2,4,neutral or dissatisfied
+SRV-80485,Female,Disloyal Customer,47,Personal Travel,Eco,251,2,4,3,2,1,3,2,neutral or dissatisfied
+SRV-80486,Male,Loyal Customer,25,Business travel,Eco,457,3,1,3,3,2,3,9,neutral or dissatisfied
+SRV-80487,Female,Loyal Customer,37,Personal Travel,Eco,3503,2,1,2,3,3,4,3,neutral or dissatisfied
+SRV-80488,Male,Loyal Customer,45,Personal Travel,Eco Plus,1375,1,1,3,1,4,2,10,neutral or dissatisfied
+SRV-80489,Female,Loyal Customer,44,Business travel,Eco,1469,1,3,2,2,2,4,14,neutral or dissatisfied
+SRV-80490,Male,Loyal Customer,46,Personal Travel,Business,783,5,3,5,3,2,3,12,satisfied
+SRV-80491,Female,Disloyal Customer,41,Personal Travel,Business,1224,3,5,2,4,1,3,13,neutral or dissatisfied
+SRV-80492,Female,Disloyal Customer,23,Business travel,Business,363,3,2,3,2,2,4,5,neutral or dissatisfied
+SRV-80493,Female,Loyal Customer,36,Business travel,Eco,1368,1,3,2,1,4,3,1,neutral or dissatisfied
+SRV-80494,Female,Loyal Customer,34,Business travel,Business,1604,4,5,4,4,1,3,2,satisfied
+SRV-80495,Female,Loyal Customer,37,Personal Travel,Business,5352,3,3,3,4,3,3,22,neutral or dissatisfied
+SRV-80496,Female,Loyal Customer,59,Business travel,Eco Plus,215,3,2,3,4,2,3,46,neutral or dissatisfied
+SRV-80497,Female,Loyal Customer,50,Personal Travel,Eco,680,2,1,2,5,3,4,0,neutral or dissatisfied
+SRV-80498,Female,Disloyal Customer,39,Personal Travel,Business,2263,4,4,3,1,3,4,1,neutral or dissatisfied
+SRV-80499,Male,Loyal Customer,33,Business travel,Eco,2163,3,3,1,5,3,3,2,neutral or dissatisfied
+SRV-80500,Female,Loyal Customer,60,Personal Travel,Business,803,2,2,3,2,3,2,11,neutral or dissatisfied
+SRV-80501,Female,Loyal Customer,30,Business travel,Eco,2540,2,2,2,2,3,4,2,neutral or dissatisfied
+SRV-80502,Female,Loyal Customer,62,Business travel,Eco,599,4,2,2,1,5,3,4,neutral or dissatisfied
+SRV-80503,Male,Loyal Customer,18,Personal Travel,Eco Plus,6605,3,2,3,3,3,4,1,neutral or dissatisfied
+SRV-80504,Male,Loyal Customer,57,Business travel,Eco Plus,260,1,3,4,2,3,3,27,neutral or dissatisfied
+SRV-80505,Male,Loyal Customer,31,Personal Travel,Eco,338,1,1,2,4,3,2,3,neutral or dissatisfied
+SRV-80506,Female,Loyal Customer,38,Business travel,Eco,420,2,4,4,3,2,2,8,neutral or dissatisfied
+SRV-80507,Female,Loyal Customer,30,Personal Travel,Eco,1423,2,1,3,4,3,2,25,neutral or dissatisfied
+SRV-80508,Male,Disloyal Customer,38,Business travel,Eco,223,3,2,2,2,2,3,27,neutral or dissatisfied
+SRV-80509,Male,Disloyal Customer,29,Business travel,Eco,955,1,2,2,2,4,4,15,neutral or dissatisfied
+SRV-80510,Male,Loyal Customer,54,Business travel,Business,2198,1,2,5,5,2,3,0,neutral or dissatisfied
+SRV-80511,Female,Loyal Customer,37,Personal Travel,Eco,942,1,4,2,4,3,3,1,neutral or dissatisfied
+SRV-80512,Male,Loyal Customer,40,Business travel,Business,232,4,4,1,4,4,3,16,neutral or dissatisfied
+SRV-80513,Male,Loyal Customer,22,Personal Travel,Eco,5188,2,4,4,4,2,3,26,neutral or dissatisfied
+SRV-80514,Male,Loyal Customer,24,Personal Travel,Eco Plus,1372,1,2,1,2,3,5,5,neutral or dissatisfied
+SRV-80515,Male,Loyal Customer,36,Business travel,Eco,466,3,1,3,3,4,2,15,neutral or dissatisfied
+SRV-80516,Male,Loyal Customer,37,Business travel,Eco,242,2,3,4,3,2,3,1,neutral or dissatisfied
+SRV-80517,Female,Disloyal Customer,43,Personal Travel,Eco Plus,1338,2,3,1,2,3,3,12,neutral or dissatisfied
+SRV-80518,Female,Loyal Customer,43,Business travel,Eco,868,2,3,3,3,3,4,24,neutral or dissatisfied
+SRV-80519,Male,Disloyal Customer,33,Business travel,Eco,2333,4,1,1,5,4,4,41,neutral or dissatisfied
+SRV-80520,Female,Loyal Customer,30,Business travel,Eco,343,2,1,2,3,1,3,25,neutral or dissatisfied
+SRV-80521,Male,Loyal Customer,38,Personal Travel,Business,1018,3,2,1,5,3,3,11,neutral or dissatisfied
+SRV-80522,Female,Disloyal Customer,57,Personal Travel,Business,3168,2,5,3,4,4,4,47,neutral or dissatisfied
+SRV-80523,Female,Loyal Customer,46,Personal Travel,Business,4944,4,4,1,4,3,3,11,neutral or dissatisfied
+SRV-80524,Female,Loyal Customer,54,Personal Travel,Eco,715,2,2,3,4,5,3,10,neutral or dissatisfied
+SRV-80525,Female,Disloyal Customer,32,Personal Travel,Eco,5600,2,3,1,3,4,3,1,neutral or dissatisfied
+SRV-80526,Male,Loyal Customer,40,Business travel,Eco,751,2,4,3,4,4,2,42,neutral or dissatisfied
+SRV-80527,Male,Disloyal Customer,66,Personal Travel,Eco,625,3,3,3,4,2,2,14,neutral or dissatisfied
+SRV-80528,Female,Disloyal Customer,19,Business travel,Eco Plus,640,2,4,3,4,2,2,5,neutral or dissatisfied
+SRV-80529,Male,Loyal Customer,72,Personal Travel,Eco,2541,2,2,3,2,3,3,5,neutral or dissatisfied
+SRV-80530,Male,Loyal Customer,39,Personal Travel,Eco Plus,406,2,2,2,3,3,2,27,neutral or dissatisfied
+SRV-80531,Male,Loyal Customer,37,Personal Travel,Eco Plus,817,1,1,3,3,3,3,0,neutral or dissatisfied
+SRV-80532,Male,Loyal Customer,30,Personal Travel,Eco,493,1,3,3,3,2,1,25,neutral or dissatisfied
+SRV-80533,Female,Loyal Customer,42,Business travel,Eco,647,1,1,1,2,3,4,8,neutral or dissatisfied
+SRV-80534,Female,Loyal Customer,44,Personal Travel,Business,458,3,3,3,3,4,5,12,satisfied
+SRV-80535,Female,Loyal Customer,55,Personal Travel,Business,2714,3,4,2,3,4,2,4,neutral or dissatisfied
+SRV-80536,Female,Loyal Customer,40,Personal Travel,Business,301,3,5,3,4,3,3,20,satisfied
+SRV-80537,Male,Loyal Customer,33,Personal Travel,Eco Plus,1953,1,2,1,3,2,4,1,neutral or dissatisfied
+SRV-80538,Male,Loyal Customer,57,Business travel,Eco,1208,1,2,4,1,3,3,24,neutral or dissatisfied
+SRV-80539,Male,Loyal Customer,31,Business travel,Eco,416,2,3,1,2,3,3,6,neutral or dissatisfied
+SRV-80540,Female,Disloyal Customer,21,Business travel,Business,4639,4,4,2,2,4,3,27,neutral or dissatisfied
+SRV-80541,Female,Disloyal Customer,18,Business travel,Eco,1263,3,3,1,2,2,3,12,neutral or dissatisfied
+SRV-80542,Female,Disloyal Customer,47,Business travel,Eco,3304,1,2,3,2,3,4,11,neutral or dissatisfied
+SRV-80543,Female,Loyal Customer,28,Personal Travel,Eco Plus,911,2,1,2,2,3,2,58,neutral or dissatisfied
+SRV-80544,Female,Loyal Customer,40,Business travel,Eco Plus,957,3,3,4,3,3,2,3,neutral or dissatisfied
+SRV-80545,Female,Loyal Customer,31,Business travel,Business,609,3,4,3,3,4,2,1,neutral or dissatisfied
+SRV-80546,Male,Disloyal Customer,42,Personal Travel,Eco,1345,2,3,1,2,5,3,5,neutral or dissatisfied
+SRV-80547,Female,Loyal Customer,45,Business travel,Eco,5793,1,3,3,2,2,2,9,neutral or dissatisfied
+SRV-80548,Male,Loyal Customer,35,Personal Travel,Business,1328,2,2,3,3,4,3,27,neutral or dissatisfied
+SRV-80549,Male,Disloyal Customer,46,Personal Travel,Eco,1024,1,1,2,2,2,5,17,neutral or dissatisfied
+SRV-80550,Male,Loyal Customer,41,Personal Travel,Business,2598,3,4,1,3,2,4,33,neutral or dissatisfied
+SRV-80551,Female,Loyal Customer,21,Personal Travel,Eco Plus,2267,2,1,4,3,4,2,18,neutral or dissatisfied
+SRV-80552,Female,Disloyal Customer,42,Personal Travel,Eco,2941,2,1,2,2,2,3,11,neutral or dissatisfied
+SRV-80553,Male,Loyal Customer,18,Personal Travel,Eco,871,3,2,3,2,5,4,26,neutral or dissatisfied
+SRV-80554,Female,Loyal Customer,25,Personal Travel,Business,2184,3,3,3,4,3,4,13,neutral or dissatisfied
+SRV-80555,Male,Loyal Customer,41,Business travel,Eco,219,3,3,2,4,3,4,9,neutral or dissatisfied
+SRV-80556,Female,Disloyal Customer,50,Business travel,Business,1171,2,3,4,4,3,3,5,neutral or dissatisfied
+SRV-80557,Male,Loyal Customer,65,Business travel,Business,2986,1,4,3,3,3,4,9,neutral or dissatisfied
+SRV-80558,Female,Loyal Customer,23,Personal Travel,Business,2041,3,4,4,4,4,4,3,satisfied
+SRV-80559,Male,Disloyal Customer,32,Business travel,Eco,3980,2,2,3,4,2,3,13,neutral or dissatisfied
+SRV-80560,Female,Loyal Customer,18,Business travel,Eco,432,2,1,2,2,3,4,5,neutral or dissatisfied
+SRV-80561,Female,Loyal Customer,48,Business travel,Business,1704,2,3,2,4,3,4,21,neutral or dissatisfied
+SRV-80562,Female,Disloyal Customer,39,Personal Travel,Business,1531,2,4,2,5,4,2,28,neutral or dissatisfied
+SRV-80563,Female,Loyal Customer,35,Personal Travel,Business,1515,1,3,2,3,2,4,2,neutral or dissatisfied
+SRV-80564,Female,Disloyal Customer,41,Business travel,Eco,1440,2,2,2,2,3,3,16,neutral or dissatisfied
+SRV-80565,Female,Loyal Customer,41,Business travel,Eco Plus,596,3,1,1,2,3,5,1,neutral or dissatisfied
+SRV-80566,Male,Loyal Customer,59,Business travel,Business,2097,3,3,3,4,1,2,17,neutral or dissatisfied
+SRV-80567,Male,Loyal Customer,68,Business travel,Business,625,1,2,4,4,5,3,0,neutral or dissatisfied
+SRV-80568,Male,Disloyal Customer,27,Personal Travel,Eco,653,1,3,2,3,2,2,1,neutral or dissatisfied
+SRV-80569,Female,Disloyal Customer,27,Personal Travel,Business,1025,2,4,5,4,2,2,10,neutral or dissatisfied
+SRV-80570,Female,Loyal Customer,42,Business travel,Eco,653,4,2,3,2,2,3,9,neutral or dissatisfied
+SRV-80571,Male,Loyal Customer,43,Business travel,Eco,1706,1,3,3,4,4,3,2,neutral or dissatisfied
+SRV-80572,Female,Loyal Customer,43,Business travel,Business,558,2,4,4,4,3,5,51,neutral or dissatisfied
+SRV-80573,Male,Loyal Customer,30,Personal Travel,Business,679,3,2,3,4,3,3,23,neutral or dissatisfied
+SRV-80574,Female,Loyal Customer,25,Personal Travel,Business,2102,2,2,5,4,5,4,6,satisfied
+SRV-80575,Female,Loyal Customer,37,Business travel,Eco,411,1,1,1,2,3,3,4,neutral or dissatisfied
+SRV-80576,Female,Loyal Customer,56,Personal Travel,Business,893,3,2,2,4,3,2,4,neutral or dissatisfied
+SRV-80577,Female,Loyal Customer,31,Business travel,Eco,308,2,1,2,3,4,3,4,neutral or dissatisfied
+SRV-80578,Female,Loyal Customer,31,Personal Travel,Eco,353,4,3,2,2,4,3,31,neutral or dissatisfied
+SRV-80579,Male,Loyal Customer,31,Personal Travel,Eco Plus,342,2,1,3,2,3,5,14,neutral or dissatisfied
+SRV-80580,Male,Loyal Customer,44,Business travel,Eco,2416,1,4,2,2,3,2,11,neutral or dissatisfied
+SRV-80581,Male,Loyal Customer,51,Business travel,Eco,300,3,3,5,5,4,4,7,neutral or dissatisfied
+SRV-80582,Female,Disloyal Customer,27,Personal Travel,Eco,1276,2,3,2,4,4,2,0,neutral or dissatisfied
+SRV-80583,Female,Loyal Customer,30,Business travel,Eco,1111,1,2,1,3,2,3,13,neutral or dissatisfied
+SRV-80584,Male,Loyal Customer,21,Personal Travel,Business,1250,1,5,3,2,2,5,9,neutral or dissatisfied
+SRV-80585,Female,Loyal Customer,18,Business travel,Business,2388,1,2,4,4,3,4,10,neutral or dissatisfied
+SRV-80586,Male,Loyal Customer,72,Personal Travel,Business,1323,5,3,4,4,2,3,4,satisfied
+SRV-80587,Female,Loyal Customer,44,Business travel,Business,2835,1,4,3,3,3,5,4,neutral or dissatisfied
+SRV-80588,Male,Loyal Customer,56,Personal Travel,Eco,1269,3,2,3,2,1,5,1,neutral or dissatisfied
+SRV-80589,Male,Disloyal Customer,46,Personal Travel,Business,1736,3,3,2,4,3,3,0,neutral or dissatisfied
+SRV-80590,Male,Disloyal Customer,44,Personal Travel,Business,2715,1,3,2,3,4,2,11,neutral or dissatisfied
+SRV-80591,Male,Loyal Customer,57,Business travel,Business,355,4,4,2,3,4,4,0,satisfied
+SRV-80592,Female,Loyal Customer,22,Business travel,Eco Plus,320,3,2,1,2,3,2,9,neutral or dissatisfied
+SRV-80593,Male,Loyal Customer,55,Business travel,Business,241,2,4,1,3,2,3,11,neutral or dissatisfied
+SRV-80594,Male,Loyal Customer,64,Business travel,Business,220,3,3,2,5,3,2,1,neutral or dissatisfied
+SRV-80595,Female,Disloyal Customer,27,Business travel,Eco,1395,3,1,3,3,3,5,1,neutral or dissatisfied
+SRV-80596,Female,Disloyal Customer,43,Business travel,Eco Plus,923,2,4,1,2,3,3,4,neutral or dissatisfied
+SRV-80597,Female,Loyal Customer,65,Business travel,Eco,819,3,3,3,2,4,3,8,neutral or dissatisfied
+SRV-80598,Female,Disloyal Customer,37,Business travel,Eco,1654,1,2,4,3,3,2,7,neutral or dissatisfied
+SRV-80599,Male,Loyal Customer,30,Business travel,Eco,645,1,2,3,1,4,4,5,neutral or dissatisfied
+SRV-80600,Female,Loyal Customer,69,Personal Travel,Eco,844,3,3,2,2,2,4,1,neutral or dissatisfied
+SRV-80601,Female,Disloyal Customer,31,Personal Travel,Eco,888,3,3,2,3,4,5,26,neutral or dissatisfied
+SRV-80602,Male,Disloyal Customer,47,Business travel,Eco,226,2,2,2,3,3,1,2,neutral or dissatisfied
+SRV-80603,Female,Loyal Customer,26,Personal Travel,Business,1043,4,4,5,3,3,4,3,satisfied
+SRV-80604,Female,Loyal Customer,57,Personal Travel,Business,1067,2,3,2,5,5,4,15,satisfied
+SRV-80605,Male,Loyal Customer,29,Business travel,Eco,638,3,2,2,1,5,5,11,neutral or dissatisfied
+SRV-80606,Male,Loyal Customer,39,Business travel,Business,253,5,4,5,4,1,4,5,satisfied
+SRV-80607,Female,Disloyal Customer,18,Personal Travel,Eco,1726,2,1,2,4,4,3,8,neutral or dissatisfied
+SRV-80608,Female,Disloyal Customer,40,Business travel,Eco Plus,1613,2,5,2,3,2,4,3,neutral or dissatisfied
+SRV-80609,Female,Loyal Customer,19,Business travel,Eco,909,1,4,3,3,3,3,18,neutral or dissatisfied
+SRV-80610,Male,Disloyal Customer,35,Personal Travel,Business,2495,2,2,5,3,3,3,1,neutral or dissatisfied
+SRV-80611,Male,Disloyal Customer,34,Business travel,Business,5315,3,5,4,3,2,3,19,neutral or dissatisfied
+SRV-80612,Female,Loyal Customer,39,Business travel,Eco,556,1,3,3,2,2,3,4,neutral or dissatisfied
+SRV-80613,Male,Disloyal Customer,65,Personal Travel,Eco,2385,3,3,4,2,3,2,7,neutral or dissatisfied
+SRV-80614,Male,Loyal Customer,47,Personal Travel,Eco,907,2,2,3,3,4,4,16,neutral or dissatisfied
+SRV-80615,Female,Disloyal Customer,46,Personal Travel,Eco,216,1,3,4,2,4,2,2,neutral or dissatisfied
+SRV-80616,Female,Loyal Customer,62,Business travel,Eco,1432,1,1,4,4,3,2,22,neutral or dissatisfied
+SRV-80617,Female,Loyal Customer,18,Business travel,Eco,1089,1,2,2,2,2,4,10,neutral or dissatisfied
+SRV-80618,Female,Loyal Customer,35,Business travel,Eco,1111,4,2,3,3,3,2,0,neutral or dissatisfied
+SRV-80619,Female,Loyal Customer,33,Personal Travel,Eco,802,1,1,2,2,5,3,20,neutral or dissatisfied
+SRV-80620,Male,Disloyal Customer,43,Business travel,Business,1803,3,3,1,4,2,4,0,neutral or dissatisfied
+SRV-80621,Male,Loyal Customer,48,Business travel,Eco,1504,3,1,5,4,3,3,14,neutral or dissatisfied
+SRV-80622,Female,Loyal Customer,32,Business travel,Eco Plus,2697,1,5,5,3,2,3,6,neutral or dissatisfied
+SRV-80623,Female,Loyal Customer,23,Business travel,Business,2717,4,5,3,4,2,4,21,satisfied
+SRV-80624,Female,Loyal Customer,18,Personal Travel,Business,1777,4,3,2,3,3,4,5,neutral or dissatisfied
+SRV-80625,Female,Loyal Customer,39,Business travel,Business,980,3,5,3,3,3,4,6,satisfied
+SRV-80626,Female,Loyal Customer,41,Business travel,Eco Plus,2040,4,3,2,3,3,3,0,neutral or dissatisfied
+SRV-80627,Male,Disloyal Customer,32,Personal Travel,Eco,2490,2,3,1,4,2,2,7,neutral or dissatisfied
+SRV-80628,Male,Loyal Customer,23,Personal Travel,Business,745,1,3,4,5,2,3,17,neutral or dissatisfied
+SRV-80629,Female,Loyal Customer,29,Business travel,Business,5314,3,4,4,5,3,3,12,satisfied
+SRV-80630,Male,Disloyal Customer,58,Business travel,Business,1841,3,4,4,5,2,3,11,satisfied
+SRV-80631,Female,Loyal Customer,36,Business travel,Business,513,5,3,3,4,3,3,6,satisfied
+SRV-80632,Male,Loyal Customer,43,Personal Travel,Eco,2119,2,3,1,3,3,3,2,neutral or dissatisfied
+SRV-80633,Male,Loyal Customer,41,Personal Travel,Business,674,3,3,2,4,5,5,2,satisfied
+SRV-80634,Male,Loyal Customer,39,Business travel,Eco,216,2,3,3,3,3,3,11,neutral or dissatisfied
+SRV-80635,Female,Loyal Customer,18,Personal Travel,Eco,1432,4,3,4,5,4,3,0,neutral or dissatisfied
+SRV-80636,Female,Loyal Customer,27,Business travel,Eco Plus,476,1,2,2,2,5,3,8,neutral or dissatisfied
+SRV-80637,Female,Disloyal Customer,42,Business travel,Business,1442,4,3,4,3,2,3,11,neutral or dissatisfied
+SRV-80638,Male,Loyal Customer,46,Personal Travel,Eco,1850,2,2,2,2,5,4,5,neutral or dissatisfied
+SRV-80639,Male,Disloyal Customer,29,Personal Travel,Eco,2912,2,3,2,2,2,3,0,neutral or dissatisfied
+SRV-80640,Male,Disloyal Customer,18,Personal Travel,Business,355,3,3,4,4,4,2,4,neutral or dissatisfied
+SRV-80641,Female,Disloyal Customer,46,Business travel,Business,1035,1,3,4,3,2,4,2,neutral or dissatisfied
+SRV-80642,Female,Loyal Customer,18,Personal Travel,Eco,2735,3,3,3,5,4,4,11,neutral or dissatisfied
+SRV-80643,Female,Disloyal Customer,48,Business travel,Eco,819,3,3,3,3,2,5,11,neutral or dissatisfied
+SRV-80644,Male,Loyal Customer,26,Personal Travel,Eco,1021,1,2,1,2,4,4,0,neutral or dissatisfied
+SRV-80645,Male,Disloyal Customer,48,Business travel,Eco Plus,639,4,3,3,1,2,3,2,neutral or dissatisfied
+SRV-80646,Female,Loyal Customer,52,Personal Travel,Eco,2953,3,1,1,1,4,3,7,neutral or dissatisfied
+SRV-80647,Female,Loyal Customer,28,Personal Travel,Eco Plus,2139,1,1,2,2,2,2,1,neutral or dissatisfied
+SRV-80648,Male,Loyal Customer,30,Business travel,Eco,1031,3,2,1,4,4,4,18,neutral or dissatisfied
+SRV-80649,Female,Disloyal Customer,51,Personal Travel,Business,377,2,4,5,4,2,3,7,neutral or dissatisfied
+SRV-80650,Female,Loyal Customer,34,Personal Travel,Eco,1232,2,1,1,4,3,5,14,neutral or dissatisfied
+SRV-80651,Female,Loyal Customer,54,Personal Travel,Business,1903,4,1,2,3,2,4,9,neutral or dissatisfied
+SRV-80652,Female,Loyal Customer,59,Business travel,Eco,273,1,2,4,2,3,3,32,neutral or dissatisfied
+SRV-80653,Female,Loyal Customer,36,Business travel,Eco,681,4,2,4,5,5,2,13,neutral or dissatisfied
+SRV-80654,Female,Disloyal Customer,62,Personal Travel,Business,403,3,5,3,4,2,2,9,neutral or dissatisfied
+SRV-80655,Female,Loyal Customer,26,Business travel,Business,1005,3,2,3,3,2,4,3,neutral or dissatisfied
+SRV-80656,Male,Loyal Customer,19,Personal Travel,Eco,3416,1,1,4,1,3,4,47,neutral or dissatisfied
+SRV-80657,Female,Loyal Customer,40,Business travel,Business,1893,3,2,2,4,4,3,1,neutral or dissatisfied
+SRV-80658,Female,Loyal Customer,40,Personal Travel,Eco,3003,2,3,4,1,2,5,3,neutral or dissatisfied
+SRV-80659,Female,Loyal Customer,40,Business travel,Eco,598,1,3,3,5,1,4,8,neutral or dissatisfied
+SRV-80660,Male,Loyal Customer,28,Personal Travel,Eco,893,4,1,4,4,3,3,1,neutral or dissatisfied
+SRV-80661,Female,Disloyal Customer,40,Personal Travel,Business,305,3,2,3,3,3,3,13,neutral or dissatisfied
+SRV-80662,Female,Loyal Customer,43,Personal Travel,Eco,852,3,1,1,3,4,3,30,neutral or dissatisfied
+SRV-80663,Female,Loyal Customer,31,Business travel,Business,1786,3,3,4,5,4,3,13,satisfied
+SRV-80664,Male,Loyal Customer,18,Business travel,Eco,405,3,2,3,1,1,4,14,neutral or dissatisfied
+SRV-80665,Male,Loyal Customer,44,Personal Travel,Business,286,2,3,1,4,3,5,34,neutral or dissatisfied
+SRV-80666,Female,Loyal Customer,26,Personal Travel,Business,321,3,3,3,2,2,3,20,neutral or dissatisfied
+SRV-80667,Female,Loyal Customer,38,Business travel,Eco Plus,240,1,4,2,2,3,2,35,neutral or dissatisfied
+SRV-80668,Male,Loyal Customer,34,Personal Travel,Eco,686,2,1,2,1,3,3,4,neutral or dissatisfied
+SRV-80669,Male,Loyal Customer,36,Business travel,Business,914,4,3,3,2,3,3,20,neutral or dissatisfied
+SRV-80670,Female,Loyal Customer,40,Personal Travel,Eco,749,3,2,2,4,2,2,4,neutral or dissatisfied
+SRV-80671,Female,Loyal Customer,20,Business travel,Eco Plus,535,1,3,1,2,4,4,4,neutral or dissatisfied
+SRV-80672,Female,Loyal Customer,24,Business travel,Eco,578,2,3,1,2,4,1,15,neutral or dissatisfied
+SRV-80673,Female,Loyal Customer,24,Personal Travel,Eco,410,2,4,2,2,3,4,7,neutral or dissatisfied
+SRV-80674,Female,Loyal Customer,59,Personal Travel,Eco Plus,337,3,1,4,2,2,3,3,neutral or dissatisfied
+SRV-80675,Male,Loyal Customer,26,Business travel,Business,583,5,3,3,3,2,3,0,neutral or dissatisfied
+SRV-80676,Female,Loyal Customer,39,Personal Travel,Business,984,2,5,4,4,2,4,7,satisfied
+SRV-80677,Female,Loyal Customer,48,Business travel,Business,1333,3,4,5,4,3,4,6,satisfied
+SRV-80678,Male,Loyal Customer,52,Business travel,Business,1803,2,4,4,3,3,2,2,neutral or dissatisfied
+SRV-80679,Male,Loyal Customer,52,Business travel,Eco,247,3,3,2,2,2,5,15,neutral or dissatisfied
+SRV-80680,Female,Loyal Customer,39,Personal Travel,Eco,673,1,2,1,4,1,1,8,neutral or dissatisfied
+SRV-80681,Male,Loyal Customer,35,Personal Travel,Eco Plus,325,3,2,3,3,3,3,17,neutral or dissatisfied
+SRV-80682,Female,Loyal Customer,41,Personal Travel,Eco Plus,401,3,1,4,3,2,4,15,neutral or dissatisfied
+SRV-80683,Female,Disloyal Customer,55,Business travel,Business,2094,2,3,2,5,2,4,4,neutral or dissatisfied
+SRV-80684,Male,Disloyal Customer,27,Personal Travel,Eco,549,1,2,5,2,3,4,25,neutral or dissatisfied
+SRV-80685,Female,Disloyal Customer,61,Business travel,Eco,278,2,5,3,2,3,2,3,neutral or dissatisfied
+SRV-80686,Male,Loyal Customer,41,Personal Travel,Business,272,3,3,4,5,2,3,6,neutral or dissatisfied
+SRV-80687,Male,Loyal Customer,44,Business travel,Eco,1297,3,3,3,1,2,4,5,neutral or dissatisfied
+SRV-80688,Female,Disloyal Customer,44,Personal Travel,Business,1392,2,3,4,5,4,3,0,satisfied
+SRV-80689,Female,Loyal Customer,18,Business travel,Business,1331,4,5,5,4,3,1,2,satisfied
+SRV-80690,Female,Loyal Customer,23,Personal Travel,Business,631,3,1,4,4,3,3,12,neutral or dissatisfied
+SRV-80691,Female,Disloyal Customer,43,Personal Travel,Eco,462,1,2,4,2,2,4,5,neutral or dissatisfied
+SRV-80692,Female,Disloyal Customer,37,Business travel,Business,534,1,4,3,3,5,3,3,neutral or dissatisfied
+SRV-80693,Male,Loyal Customer,57,Business travel,Business,1350,5,3,2,2,5,4,6,satisfied
+SRV-80694,Female,Disloyal Customer,28,Business travel,Eco,301,1,2,2,1,3,2,0,neutral or dissatisfied
+SRV-80695,Female,Loyal Customer,59,Business travel,Eco,520,1,3,3,2,4,4,6,neutral or dissatisfied
+SRV-80696,Female,Loyal Customer,31,Business travel,Business,1101,1,3,2,3,4,4,16,neutral or dissatisfied
+SRV-80697,Male,Disloyal Customer,18,Business travel,Eco,1661,3,2,3,3,2,4,26,neutral or dissatisfied
+SRV-80698,Male,Loyal Customer,25,Business travel,Eco,3143,2,1,1,4,2,4,24,neutral or dissatisfied
+SRV-80699,Male,Disloyal Customer,47,Business travel,Business,1995,2,2,4,4,2,4,38,neutral or dissatisfied
+SRV-80700,Male,Loyal Customer,37,Business travel,Eco Plus,2154,1,1,3,2,4,4,2,neutral or dissatisfied
+SRV-80701,Female,Loyal Customer,44,Business travel,Business,370,2,3,2,2,5,2,13,neutral or dissatisfied
+SRV-80702,Male,Loyal Customer,32,Business travel,Business,223,3,3,3,3,3,4,1,neutral or dissatisfied
+SRV-80703,Female,Loyal Customer,48,Personal Travel,Eco,613,1,2,2,2,4,4,8,neutral or dissatisfied
+SRV-80704,Female,Loyal Customer,27,Business travel,Business,1093,4,3,3,5,1,4,7,neutral or dissatisfied
+SRV-80705,Male,Disloyal Customer,39,Business travel,Business,262,4,2,3,5,3,4,10,satisfied
+SRV-80706,Female,Disloyal Customer,28,Business travel,Eco,1281,1,2,1,2,4,3,4,neutral or dissatisfied
+SRV-80707,Male,Loyal Customer,18,Personal Travel,Eco,571,3,2,4,3,4,4,0,neutral or dissatisfied
+SRV-80708,Male,Loyal Customer,51,Personal Travel,Eco,538,3,1,2,3,2,2,3,neutral or dissatisfied
+SRV-80709,Male,Disloyal Customer,21,Business travel,Eco,1110,1,3,2,2,2,3,15,neutral or dissatisfied
+SRV-80710,Male,Loyal Customer,42,Business travel,Eco Plus,1719,2,3,2,1,2,2,2,neutral or dissatisfied
+SRV-80711,Female,Loyal Customer,18,Personal Travel,Eco,1295,2,3,1,3,3,3,8,neutral or dissatisfied
+SRV-80712,Male,Disloyal Customer,38,Personal Travel,Eco Plus,1698,1,3,3,2,2,5,0,neutral or dissatisfied
+SRV-80713,Female,Loyal Customer,47,Personal Travel,Eco,1128,3,2,1,4,2,3,11,neutral or dissatisfied
+SRV-80714,Female,Loyal Customer,53,Personal Travel,Business,212,3,4,2,3,1,5,6,neutral or dissatisfied
+SRV-80715,Male,Disloyal Customer,32,Business travel,Business,551,1,5,3,4,3,3,11,neutral or dissatisfied
+SRV-80716,Female,Disloyal Customer,40,Business travel,Business,3133,3,4,3,3,2,4,19,neutral or dissatisfied
+SRV-80717,Female,Loyal Customer,29,Business travel,Eco,705,2,3,2,4,3,2,16,neutral or dissatisfied
+SRV-80718,Female,Disloyal Customer,29,Personal Travel,Eco,422,2,3,2,1,3,2,1,neutral or dissatisfied
+SRV-80719,Male,Loyal Customer,39,Personal Travel,Eco,2798,1,3,3,4,2,4,5,neutral or dissatisfied
+SRV-80720,Female,Loyal Customer,48,Business travel,Business,1145,3,3,2,4,3,1,0,neutral or dissatisfied
+SRV-80721,Male,Disloyal Customer,55,Business travel,Eco,2244,3,3,4,4,4,4,0,neutral or dissatisfied
+SRV-80722,Female,Disloyal Customer,44,Business travel,Eco Plus,815,5,4,3,4,2,2,6,neutral or dissatisfied
+SRV-80723,Male,Loyal Customer,42,Business travel,Eco,483,1,1,3,1,4,2,1,neutral or dissatisfied
+SRV-80724,Male,Loyal Customer,46,Business travel,Business,423,2,5,1,4,3,4,28,neutral or dissatisfied
+SRV-80725,Female,Loyal Customer,52,Personal Travel,Business,3064,1,3,5,4,4,2,1,neutral or dissatisfied
+SRV-80726,Female,Loyal Customer,39,Personal Travel,Business,1241,4,3,2,4,2,3,4,neutral or dissatisfied
+SRV-80727,Male,Loyal Customer,28,Personal Travel,Business,562,3,4,4,3,3,3,5,neutral or dissatisfied
+SRV-80728,Female,Disloyal Customer,28,Business travel,Eco,893,4,1,1,3,4,3,15,neutral or dissatisfied
+SRV-80729,Female,Loyal Customer,43,Business travel,Eco,1016,1,3,4,4,2,2,14,neutral or dissatisfied
+SRV-80730,Female,Loyal Customer,53,Business travel,Business,476,3,4,4,3,3,3,37,neutral or dissatisfied
+SRV-80731,Female,Loyal Customer,24,Business travel,Business,1222,2,3,1,4,1,3,30,neutral or dissatisfied
+SRV-80732,Male,Loyal Customer,32,Business travel,Business,4042,3,3,3,2,2,3,11,neutral or dissatisfied
+SRV-80733,Male,Loyal Customer,41,Business travel,Business,5547,2,2,3,3,4,3,25,neutral or dissatisfied
+SRV-80734,Female,Loyal Customer,51,Business travel,Business,3073,3,3,4,5,2,3,1,neutral or dissatisfied
+SRV-80735,Female,Disloyal Customer,19,Personal Travel,Eco,904,3,1,2,3,2,2,11,neutral or dissatisfied
+SRV-80736,Female,Disloyal Customer,22,Personal Travel,Eco,1870,3,3,2,3,4,3,1,neutral or dissatisfied
+SRV-80737,Male,Disloyal Customer,38,Business travel,Eco,2996,2,3,2,2,2,4,5,neutral or dissatisfied
+SRV-80738,Female,Disloyal Customer,37,Business travel,Eco,327,1,4,2,2,3,4,9,neutral or dissatisfied
+SRV-80739,Male,Loyal Customer,42,Business travel,Eco Plus,1338,4,3,2,2,3,4,14,neutral or dissatisfied
+SRV-80740,Female,Loyal Customer,44,Personal Travel,Business,4592,1,3,4,4,4,3,8,neutral or dissatisfied
+SRV-80741,Male,Disloyal Customer,43,Personal Travel,Eco,551,1,3,2,2,5,4,11,neutral or dissatisfied
+SRV-80742,Female,Loyal Customer,27,Personal Travel,Business,1017,2,3,4,4,2,4,9,neutral or dissatisfied
+SRV-80743,Male,Loyal Customer,42,Business travel,Business,318,1,5,4,3,3,3,12,neutral or dissatisfied
+SRV-80744,Female,Loyal Customer,44,Business travel,Eco,573,1,3,2,3,4,3,41,neutral or dissatisfied
+SRV-80745,Male,Loyal Customer,32,Business travel,Eco,394,2,3,2,3,2,1,5,neutral or dissatisfied
+SRV-80746,Male,Disloyal Customer,58,Personal Travel,Eco,666,1,2,4,4,5,3,56,neutral or dissatisfied
+SRV-80747,Male,Loyal Customer,45,Personal Travel,Business,2815,2,5,1,2,2,2,2,neutral or dissatisfied
+SRV-80748,Female,Loyal Customer,33,Business travel,Eco,305,1,2,2,2,5,5,4,neutral or dissatisfied
+SRV-80749,Male,Loyal Customer,41,Personal Travel,Eco,750,2,4,1,4,5,3,6,neutral or dissatisfied
+SRV-80750,Male,Loyal Customer,40,Business travel,Eco,1817,3,1,1,2,3,3,5,neutral or dissatisfied
+SRV-80751,Female,Loyal Customer,32,Business travel,Business,1675,1,1,2,4,3,3,0,neutral or dissatisfied
+SRV-80752,Male,Loyal Customer,43,Personal Travel,Business,908,4,4,2,3,2,2,6,neutral or dissatisfied
+SRV-80753,Male,Disloyal Customer,24,Personal Travel,Eco,530,1,4,3,3,3,2,4,neutral or dissatisfied
+SRV-80754,Female,Loyal Customer,45,Personal Travel,Eco Plus,8082,1,2,2,2,5,4,15,neutral or dissatisfied
+SRV-80755,Male,Disloyal Customer,39,Business travel,Business,896,1,4,3,5,2,2,2,neutral or dissatisfied
+SRV-80756,Female,Loyal Customer,54,Business travel,Eco,1013,1,4,5,1,3,3,6,neutral or dissatisfied
+SRV-80757,Male,Disloyal Customer,53,Personal Travel,Eco,849,3,2,2,3,3,4,1,neutral or dissatisfied
+SRV-80758,Female,Disloyal Customer,25,Business travel,Eco Plus,996,2,2,1,2,3,4,20,neutral or dissatisfied
+SRV-80759,Female,Loyal Customer,36,Personal Travel,Eco,458,3,1,2,4,2,2,3,neutral or dissatisfied
+SRV-80760,Male,Loyal Customer,45,Business travel,Eco Plus,251,2,2,2,2,5,2,1,neutral or dissatisfied
+SRV-80761,Female,Loyal Customer,35,Business travel,Business,3056,3,5,3,4,4,3,2,satisfied
+SRV-80762,Female,Disloyal Customer,29,Personal Travel,Eco,325,3,3,2,3,3,3,21,neutral or dissatisfied
+SRV-80763,Female,Disloyal Customer,47,Personal Travel,Business,701,1,3,5,5,3,3,3,neutral or dissatisfied
+SRV-80764,Male,Loyal Customer,28,Business travel,Business,514,4,4,5,3,3,3,3,satisfied
+SRV-80765,Female,Loyal Customer,37,Personal Travel,Eco,1160,1,4,3,3,2,4,19,neutral or dissatisfied
+SRV-80766,Male,Loyal Customer,35,Business travel,Business,227,2,4,2,5,3,4,12,neutral or dissatisfied
+SRV-80767,Male,Disloyal Customer,33,Business travel,Business,249,4,5,4,5,3,3,82,neutral or dissatisfied
+SRV-80768,Male,Disloyal Customer,28,Personal Travel,Eco,3578,2,2,2,3,4,3,16,neutral or dissatisfied
+SRV-80769,Female,Loyal Customer,41,Business travel,Eco,496,1,2,3,3,2,3,3,neutral or dissatisfied
+SRV-80770,Female,Disloyal Customer,47,Business travel,Eco Plus,364,2,2,2,2,3,3,6,neutral or dissatisfied
+SRV-80771,Male,Loyal Customer,35,Business travel,Eco,424,1,3,4,4,2,4,33,neutral or dissatisfied
+SRV-80772,Male,Disloyal Customer,42,Personal Travel,Eco,2358,2,2,1,3,3,4,7,neutral or dissatisfied
+SRV-80773,Male,Disloyal Customer,49,Business travel,Eco,586,2,1,2,4,4,2,1,neutral or dissatisfied
+SRV-80774,Female,Disloyal Customer,51,Business travel,Business,1607,3,5,2,3,2,4,40,neutral or dissatisfied
+SRV-80775,Male,Loyal Customer,43,Business travel,Business,1489,4,2,2,3,3,3,3,neutral or dissatisfied
+SRV-80776,Male,Loyal Customer,23,Personal Travel,Eco,544,1,1,3,3,4,4,1,neutral or dissatisfied
+SRV-80777,Male,Loyal Customer,20,Business travel,Eco Plus,483,4,3,3,3,3,3,0,neutral or dissatisfied
+SRV-80778,Female,Loyal Customer,38,Personal Travel,Business,3673,2,3,4,4,1,3,24,neutral or dissatisfied
+SRV-80779,Male,Loyal Customer,37,Business travel,Eco,1158,2,3,1,3,2,4,4,neutral or dissatisfied
+SRV-80780,Male,Loyal Customer,32,Business travel,Eco Plus,311,3,4,5,3,5,5,10,satisfied
+SRV-80781,Male,Disloyal Customer,70,Business travel,Eco,4693,2,1,1,2,1,4,34,neutral or dissatisfied
+SRV-80782,Female,Disloyal Customer,53,Personal Travel,Eco,852,1,4,3,3,1,4,8,neutral or dissatisfied
+SRV-80783,Male,Loyal Customer,30,Personal Travel,Eco,2775,2,2,1,2,3,3,4,neutral or dissatisfied
+SRV-80784,Male,Loyal Customer,27,Personal Travel,Eco Plus,878,1,3,1,5,3,4,0,neutral or dissatisfied
+SRV-80785,Male,Loyal Customer,57,Personal Travel,Eco,4058,4,1,2,2,5,4,19,neutral or dissatisfied
+SRV-80786,Female,Loyal Customer,39,Personal Travel,Eco,579,1,3,2,2,3,3,16,neutral or dissatisfied
+SRV-80787,Female,Loyal Customer,18,Business travel,Business,949,3,3,3,3,3,3,20,neutral or dissatisfied
+SRV-80788,Male,Loyal Customer,48,Personal Travel,Eco,787,3,2,3,2,3,3,5,neutral or dissatisfied
+SRV-80789,Male,Loyal Customer,41,Personal Travel,Eco,481,4,4,3,4,3,3,14,neutral or dissatisfied
+SRV-80790,Male,Loyal Customer,43,Business travel,Eco Plus,2300,3,2,3,3,4,4,3,neutral or dissatisfied
+SRV-80791,Female,Disloyal Customer,38,Business travel,Eco,2333,1,3,3,3,2,3,12,neutral or dissatisfied
+SRV-80792,Female,Loyal Customer,30,Business travel,Eco,1007,1,3,2,2,1,3,7,neutral or dissatisfied
+SRV-80793,Female,Disloyal Customer,62,Personal Travel,Business,1147,4,2,1,5,2,3,10,neutral or dissatisfied
+SRV-80794,Female,Loyal Customer,29,Business travel,Eco,556,2,2,1,4,3,3,34,neutral or dissatisfied
+SRV-80795,Male,Loyal Customer,42,Business travel,Eco,1386,4,2,3,2,3,4,38,neutral or dissatisfied
+SRV-80796,Male,Loyal Customer,35,Personal Travel,Eco,1784,2,1,2,3,4,5,3,neutral or dissatisfied
+SRV-80797,Female,Disloyal Customer,42,Business travel,Eco,1129,3,4,3,2,4,2,0,neutral or dissatisfied
+SRV-80798,Male,Loyal Customer,33,Business travel,Business,478,2,2,2,4,3,4,4,neutral or dissatisfied
+SRV-80799,Male,Disloyal Customer,38,Business travel,Eco,921,4,2,2,3,1,2,16,neutral or dissatisfied
+SRV-80800,Female,Loyal Customer,18,Personal Travel,Eco Plus,1045,2,3,3,3,2,3,7,neutral or dissatisfied
+SRV-80801,Female,Loyal Customer,61,Business travel,Eco,1859,3,2,2,3,2,3,4,neutral or dissatisfied
+SRV-80802,Female,Loyal Customer,25,Business travel,Eco,3232,1,3,2,2,2,2,1,neutral or dissatisfied
+SRV-80803,Male,Disloyal Customer,51,Business travel,Business,2143,1,3,3,4,4,4,21,neutral or dissatisfied
+SRV-80804,Male,Loyal Customer,49,Business travel,Eco Plus,498,3,2,3,3,5,3,8,neutral or dissatisfied
+SRV-80805,Female,Loyal Customer,23,Business travel,Eco,421,3,2,2,2,2,4,8,neutral or dissatisfied
+SRV-80806,Male,Loyal Customer,52,Business travel,Eco,998,1,2,3,1,2,3,1,neutral or dissatisfied
+SRV-80807,Male,Disloyal Customer,36,Business travel,Eco,652,3,1,2,3,3,3,4,neutral or dissatisfied
+SRV-80808,Male,Loyal Customer,38,Personal Travel,Business,1243,5,4,3,4,3,4,79,neutral or dissatisfied
+SRV-80809,Male,Loyal Customer,46,Business travel,Eco,1550,1,2,1,2,4,4,40,neutral or dissatisfied
+SRV-80810,Female,Disloyal Customer,53,Business travel,Eco,2934,2,2,2,2,2,5,12,neutral or dissatisfied
+SRV-80811,Male,Loyal Customer,50,Business travel,Eco,256,3,4,1,2,5,2,2,neutral or dissatisfied
+SRV-80812,Male,Loyal Customer,40,Business travel,Business,362,2,4,4,2,2,2,16,neutral or dissatisfied
+SRV-80813,Female,Loyal Customer,38,Business travel,Eco,3127,3,1,1,2,3,4,11,neutral or dissatisfied
+SRV-80814,Male,Loyal Customer,26,Business travel,Business,3423,1,3,2,2,2,4,9,neutral or dissatisfied
+SRV-80815,Female,Loyal Customer,41,Business travel,Business,715,3,2,2,4,5,3,6,neutral or dissatisfied
+SRV-80816,Male,Disloyal Customer,26,Business travel,Eco,640,1,2,4,3,2,4,12,neutral or dissatisfied
+SRV-80817,Female,Loyal Customer,41,Personal Travel,Eco Plus,225,1,4,1,2,2,2,10,neutral or dissatisfied
+SRV-80818,Female,Loyal Customer,38,Business travel,Business,354,2,4,2,4,3,2,18,neutral or dissatisfied
+SRV-80819,Male,Loyal Customer,40,Business travel,Business,2235,3,3,4,4,2,4,16,neutral or dissatisfied
+SRV-80820,Male,Loyal Customer,18,Business travel,Eco,631,1,2,3,3,4,2,11,neutral or dissatisfied
+SRV-80821,Female,Loyal Customer,18,Personal Travel,Eco Plus,2081,3,3,3,1,2,3,5,neutral or dissatisfied
+SRV-80822,Female,Loyal Customer,54,Business travel,Eco,2523,2,1,3,4,4,3,7,neutral or dissatisfied
+SRV-80823,Female,Loyal Customer,27,Business travel,Eco Plus,1254,3,3,3,2,4,3,24,neutral or dissatisfied
+SRV-80824,Female,Loyal Customer,22,Business travel,Business,291,4,4,3,3,5,5,42,neutral or dissatisfied
+SRV-80825,Female,Loyal Customer,61,Business travel,Eco,441,2,2,1,3,2,4,21,neutral or dissatisfied
+SRV-80826,Male,Loyal Customer,46,Business travel,Business,2811,1,4,4,5,4,3,21,satisfied
+SRV-80827,Male,Loyal Customer,35,Personal Travel,Eco,792,1,5,3,3,5,2,2,neutral or dissatisfied
+SRV-80828,Female,Loyal Customer,25,Personal Travel,Business,695,3,3,2,5,1,3,17,neutral or dissatisfied
+SRV-80829,Male,Loyal Customer,58,Personal Travel,Eco Plus,1640,2,3,2,3,3,2,40,neutral or dissatisfied
+SRV-80830,Male,Loyal Customer,44,Business travel,Business,2213,1,3,5,2,1,2,5,neutral or dissatisfied
+SRV-80831,Male,Loyal Customer,33,Business travel,Eco,295,2,2,2,3,4,4,6,neutral or dissatisfied
+SRV-80832,Male,Loyal Customer,32,Personal Travel,Business,532,2,3,2,5,4,1,7,neutral or dissatisfied
+SRV-80833,Female,Loyal Customer,41,Business travel,Business,2400,3,3,2,3,3,3,2,neutral or dissatisfied
+SRV-80834,Female,Loyal Customer,20,Personal Travel,Eco,1874,2,4,3,3,3,4,11,neutral or dissatisfied
+SRV-80835,Male,Loyal Customer,40,Business travel,Eco,2841,2,2,1,4,5,3,2,neutral or dissatisfied
+SRV-80836,Female,Loyal Customer,57,Personal Travel,Business,2378,1,2,2,3,2,4,25,neutral or dissatisfied
+SRV-80837,Male,Loyal Customer,51,Business travel,Eco,2710,1,3,3,2,3,5,31,neutral or dissatisfied
+SRV-80838,Female,Disloyal Customer,50,Business travel,Business,467,4,2,1,3,2,4,0,neutral or dissatisfied
+SRV-80839,Female,Disloyal Customer,51,Business travel,Eco Plus,2283,3,2,1,2,2,5,23,neutral or dissatisfied
+SRV-80840,Male,Loyal Customer,30,Business travel,Eco,1154,1,1,1,2,3,2,41,neutral or dissatisfied
+SRV-80841,Female,Loyal Customer,50,Personal Travel,Eco,1078,1,3,3,2,3,2,4,neutral or dissatisfied
+SRV-80842,Female,Loyal Customer,36,Personal Travel,Business,1203,2,4,2,3,4,3,10,neutral or dissatisfied
+SRV-80843,Female,Loyal Customer,18,Personal Travel,Eco,2761,4,3,2,2,3,3,39,neutral or dissatisfied
+SRV-80844,Male,Loyal Customer,18,Business travel,Eco,218,2,4,3,2,3,2,15,neutral or dissatisfied
+SRV-80845,Female,Loyal Customer,42,Business travel,Eco,1231,2,4,2,2,3,3,19,neutral or dissatisfied
+SRV-80846,Female,Loyal Customer,58,Business travel,Eco,332,2,2,2,2,1,3,11,neutral or dissatisfied
+SRV-80847,Female,Loyal Customer,35,Business travel,Eco,1237,2,1,1,4,4,4,5,neutral or dissatisfied
+SRV-80848,Female,Loyal Customer,29,Personal Travel,Eco,549,4,2,3,3,5,3,5,neutral or dissatisfied
+SRV-80849,Female,Loyal Customer,31,Business travel,Eco,270,2,3,2,1,2,3,4,neutral or dissatisfied
+SRV-80850,Male,Loyal Customer,49,Business travel,Business,867,1,4,3,4,3,5,32,neutral or dissatisfied
+SRV-80851,Female,Disloyal Customer,41,Personal Travel,Eco,581,4,3,2,3,3,4,31,neutral or dissatisfied
+SRV-80852,Male,Loyal Customer,60,Business travel,Eco,475,1,1,4,2,4,2,67,neutral or dissatisfied
+SRV-80853,Male,Loyal Customer,38,Personal Travel,Eco Plus,2347,2,1,1,1,2,3,25,neutral or dissatisfied
+SRV-80854,Female,Loyal Customer,28,Personal Travel,Eco,903,3,1,1,2,1,3,15,neutral or dissatisfied
+SRV-80855,Female,Loyal Customer,27,Personal Travel,Eco,333,1,3,3,2,1,5,17,neutral or dissatisfied
+SRV-80856,Male,Disloyal Customer,49,Business travel,Business,2711,2,3,3,5,3,3,8,neutral or dissatisfied
+SRV-80857,Female,Loyal Customer,44,Business travel,Business,810,3,3,2,4,3,3,30,neutral or dissatisfied
+SRV-80858,Male,Loyal Customer,40,Personal Travel,Eco,1795,2,3,3,2,1,4,37,neutral or dissatisfied
+SRV-80859,Male,Loyal Customer,43,Business travel,Business,755,4,4,5,4,4,3,34,neutral or dissatisfied
+SRV-80860,Male,Loyal Customer,38,Personal Travel,Business,1145,3,3,4,4,4,2,2,neutral or dissatisfied
+SRV-80861,Female,Disloyal Customer,46,Business travel,Business,4122,3,4,4,4,3,3,7,satisfied
+SRV-80862,Female,Loyal Customer,49,Business travel,Eco,417,1,2,2,2,2,5,57,neutral or dissatisfied
+SRV-80863,Male,Disloyal Customer,32,Business travel,Eco Plus,1253,2,2,2,2,4,2,27,neutral or dissatisfied
+SRV-80864,Male,Disloyal Customer,27,Business travel,Eco,513,1,4,4,3,4,2,0,neutral or dissatisfied
+SRV-80865,Female,Loyal Customer,24,Personal Travel,Eco,800,3,2,1,3,3,2,11,neutral or dissatisfied
+SRV-80866,Male,Loyal Customer,50,Personal Travel,Eco,446,3,2,2,3,2,4,0,neutral or dissatisfied
+SRV-80867,Female,Disloyal Customer,28,Business travel,Eco,411,2,3,2,3,3,3,13,neutral or dissatisfied
+SRV-80868,Female,Loyal Customer,46,Business travel,Eco,521,3,3,2,3,2,3,24,neutral or dissatisfied
+SRV-80869,Male,Disloyal Customer,69,Business travel,Eco,2388,1,1,2,3,3,3,21,neutral or dissatisfied
+SRV-80870,Female,Loyal Customer,34,Business travel,Eco,730,3,1,2,3,4,4,9,neutral or dissatisfied
+SRV-80871,Female,Loyal Customer,18,Business travel,Business,3674,3,3,3,3,2,3,5,neutral or dissatisfied
+SRV-80872,Female,Loyal Customer,40,Personal Travel,Eco,963,3,3,3,4,3,4,13,neutral or dissatisfied
+SRV-80873,Female,Disloyal Customer,39,Personal Travel,Eco,1592,2,2,2,1,2,3,0,neutral or dissatisfied
+SRV-80874,Male,Loyal Customer,43,Business travel,Eco,633,4,3,2,3,1,2,22,neutral or dissatisfied
+SRV-80875,Male,Disloyal Customer,46,Personal Travel,Business,892,4,4,3,4,3,2,4,neutral or dissatisfied
+SRV-80876,Female,Loyal Customer,41,Personal Travel,Eco,885,3,3,2,4,2,3,4,neutral or dissatisfied
+SRV-80877,Male,Loyal Customer,53,Business travel,Eco,235,4,5,3,3,2,5,22,neutral or dissatisfied
+SRV-80878,Male,Disloyal Customer,33,Personal Travel,Eco,914,1,2,2,2,3,5,12,neutral or dissatisfied
+SRV-80879,Female,Loyal Customer,61,Business travel,Eco,1624,3,2,3,4,1,4,2,neutral or dissatisfied
+SRV-80880,Female,Loyal Customer,36,Business travel,Eco,612,2,3,4,4,3,3,7,neutral or dissatisfied
+SRV-80881,Female,Loyal Customer,30,Business travel,Eco,1275,4,3,2,4,4,3,3,neutral or dissatisfied
+SRV-80882,Female,Loyal Customer,18,Business travel,Eco Plus,1491,3,2,1,2,4,2,1,neutral or dissatisfied
+SRV-80883,Male,Loyal Customer,22,Personal Travel,Eco,1513,1,2,1,2,3,5,0,neutral or dissatisfied
+SRV-80884,Male,Loyal Customer,18,Personal Travel,Eco,613,1,2,2,1,3,4,37,neutral or dissatisfied
+SRV-80885,Female,Loyal Customer,18,Personal Travel,Eco Plus,2568,2,2,3,2,2,3,0,neutral or dissatisfied
+SRV-80886,Male,Loyal Customer,38,Personal Travel,Eco,1579,2,2,2,3,3,2,36,neutral or dissatisfied
+SRV-80887,Female,Disloyal Customer,42,Personal Travel,Eco,677,1,3,3,3,3,4,6,neutral or dissatisfied
+SRV-80888,Male,Disloyal Customer,34,Personal Travel,Eco,457,1,4,2,1,2,4,8,neutral or dissatisfied
+SRV-80889,Male,Loyal Customer,40,Personal Travel,Eco,266,1,1,1,4,3,4,36,neutral or dissatisfied
+SRV-80890,Female,Disloyal Customer,35,Business travel,Eco,779,1,1,2,1,2,4,2,neutral or dissatisfied
+SRV-80891,Male,Disloyal Customer,46,Personal Travel,Business,3850,4,5,2,3,2,4,5,neutral or dissatisfied
+SRV-80892,Male,Disloyal Customer,45,Business travel,Business,516,3,3,3,5,4,3,5,satisfied
+SRV-80893,Female,Loyal Customer,23,Business travel,Business,5238,2,2,4,4,5,3,2,neutral or dissatisfied
+SRV-80894,Male,Disloyal Customer,55,Personal Travel,Business,1692,2,3,2,4,4,4,15,neutral or dissatisfied
+SRV-80895,Male,Disloyal Customer,52,Business travel,Eco,295,3,4,1,1,3,4,4,neutral or dissatisfied
+SRV-80896,Female,Loyal Customer,50,Business travel,Business,1873,4,2,3,3,3,2,15,neutral or dissatisfied
+SRV-80897,Male,Disloyal Customer,47,Business travel,Eco Plus,402,2,2,2,3,2,4,13,neutral or dissatisfied
+SRV-80898,Female,Loyal Customer,38,Business travel,Eco,469,2,1,2,3,2,4,1,neutral or dissatisfied
+SRV-80899,Female,Loyal Customer,40,Business travel,Eco,3076,1,3,4,3,4,3,10,neutral or dissatisfied
+SRV-80900,Male,Disloyal Customer,21,Business travel,Eco,979,3,3,3,2,2,4,35,neutral or dissatisfied
+SRV-80901,Female,Loyal Customer,44,Personal Travel,Eco,8417,2,4,3,4,2,2,12,neutral or dissatisfied
+SRV-80902,Male,Disloyal Customer,21,Business travel,Eco Plus,1049,2,2,1,3,2,3,1,neutral or dissatisfied
+SRV-80903,Male,Loyal Customer,57,Business travel,Eco Plus,647,1,4,1,2,4,3,3,neutral or dissatisfied
+SRV-80904,Female,Loyal Customer,32,Business travel,Eco,625,1,2,2,2,1,3,11,neutral or dissatisfied
+SRV-80905,Male,Loyal Customer,41,Personal Travel,Eco,3072,3,2,2,3,3,4,1,neutral or dissatisfied
+SRV-80906,Female,Loyal Customer,18,Personal Travel,Business,265,3,3,4,3,2,3,14,neutral or dissatisfied
+SRV-80907,Female,Loyal Customer,56,Personal Travel,Eco Plus,933,1,2,2,2,4,3,18,neutral or dissatisfied
+SRV-80908,Male,Loyal Customer,18,Personal Travel,Eco,1760,2,3,3,2,4,2,5,neutral or dissatisfied
+SRV-80909,Female,Loyal Customer,33,Personal Travel,Eco Plus,2391,1,4,2,3,3,3,3,neutral or dissatisfied
+SRV-80910,Male,Loyal Customer,60,Business travel,Eco,2167,2,3,4,3,4,3,31,neutral or dissatisfied
+SRV-80911,Female,Loyal Customer,35,Business travel,Eco Plus,894,1,2,1,4,4,3,2,neutral or dissatisfied
+SRV-80912,Male,Loyal Customer,37,Personal Travel,Eco,962,2,1,2,3,3,3,0,neutral or dissatisfied
+SRV-80913,Male,Disloyal Customer,55,Business travel,Eco,641,2,2,2,3,5,5,0,neutral or dissatisfied
+SRV-80914,Male,Loyal Customer,44,Business travel,Eco,2089,2,1,3,2,3,2,0,neutral or dissatisfied
+SRV-80915,Female,Loyal Customer,35,Business travel,Business,523,2,4,2,3,3,2,32,neutral or dissatisfied
+SRV-80916,Female,Loyal Customer,31,Business travel,Eco Plus,527,2,3,3,2,5,5,16,neutral or dissatisfied
+SRV-80917,Female,Loyal Customer,33,Business travel,Business,1545,5,3,5,4,3,3,7,satisfied
+SRV-80918,Male,Loyal Customer,56,Business travel,Eco,4797,1,2,3,1,4,3,10,neutral or dissatisfied
+SRV-80919,Female,Disloyal Customer,42,Business travel,Eco Plus,1689,1,1,3,3,4,2,9,neutral or dissatisfied
+SRV-80920,Female,Loyal Customer,32,Personal Travel,Business,588,4,2,2,4,1,4,14,neutral or dissatisfied
+SRV-80921,Male,Disloyal Customer,30,Personal Travel,Business,459,5,2,1,2,2,3,2,neutral or dissatisfied
+SRV-80922,Female,Disloyal Customer,34,Business travel,Business,2884,4,4,2,4,2,1,11,neutral or dissatisfied
+SRV-80923,Female,Loyal Customer,36,Business travel,Eco Plus,1708,2,2,1,1,2,4,4,neutral or dissatisfied
+SRV-80924,Female,Loyal Customer,32,Business travel,Eco,530,3,2,3,3,3,3,9,neutral or dissatisfied
+SRV-80925,Male,Disloyal Customer,42,Personal Travel,Eco,807,4,1,3,2,4,2,8,neutral or dissatisfied
+SRV-80926,Female,Loyal Customer,33,Business travel,Eco,4491,3,1,1,4,2,4,1,neutral or dissatisfied
+SRV-80927,Male,Loyal Customer,61,Personal Travel,Eco,2635,2,3,4,2,4,4,26,neutral or dissatisfied
+SRV-80928,Female,Loyal Customer,45,Business travel,Eco,2079,2,3,5,3,3,4,22,neutral or dissatisfied
+SRV-80929,Male,Loyal Customer,18,Business travel,Eco,1358,3,2,3,3,1,4,3,neutral or dissatisfied
+SRV-80930,Male,Loyal Customer,18,Business travel,Eco Plus,2567,2,1,4,3,3,4,6,neutral or dissatisfied
+SRV-80931,Male,Loyal Customer,52,Personal Travel,Eco,1167,3,5,2,3,1,3,10,neutral or dissatisfied
+SRV-80932,Female,Disloyal Customer,45,Personal Travel,Eco,478,1,1,4,2,1,3,2,neutral or dissatisfied
+SRV-80933,Female,Loyal Customer,45,Personal Travel,Eco,1493,3,2,1,5,3,3,6,neutral or dissatisfied
+SRV-80934,Male,Loyal Customer,41,Personal Travel,Eco,2114,2,4,4,2,3,4,24,neutral or dissatisfied
+SRV-80935,Female,Loyal Customer,51,Business travel,Eco Plus,1136,1,2,3,3,4,4,25,neutral or dissatisfied
+SRV-80936,Male,Loyal Customer,37,Business travel,Business,740,4,3,3,4,3,4,17,satisfied
+SRV-80937,Male,Loyal Customer,32,Business travel,Eco,568,2,4,3,5,4,3,8,neutral or dissatisfied
+SRV-80938,Male,Disloyal Customer,59,Business travel,Business,576,4,1,3,4,3,3,24,neutral or dissatisfied
+SRV-80939,Male,Loyal Customer,30,Business travel,Eco Plus,1135,2,1,2,3,4,2,8,neutral or dissatisfied
+SRV-80940,Female,Disloyal Customer,41,Personal Travel,Eco,1855,3,3,3,4,3,3,7,neutral or dissatisfied
+SRV-80941,Female,Loyal Customer,36,Business travel,Business,365,5,3,2,2,5,4,30,neutral or dissatisfied
+SRV-80942,Male,Loyal Customer,40,Business travel,Business,467,2,3,3,3,3,3,0,neutral or dissatisfied
+SRV-80943,Male,Loyal Customer,50,Personal Travel,Eco,666,3,2,1,4,1,4,21,neutral or dissatisfied
+SRV-80944,Female,Disloyal Customer,29,Business travel,Eco,445,3,2,2,2,1,3,10,neutral or dissatisfied
+SRV-80945,Male,Loyal Customer,33,Business travel,Eco,1524,1,2,3,1,2,2,6,neutral or dissatisfied
+SRV-80946,Female,Loyal Customer,50,Personal Travel,Eco,722,3,2,2,3,3,2,14,neutral or dissatisfied
+SRV-80947,Female,Disloyal Customer,29,Personal Travel,Eco,1904,4,3,2,3,4,3,29,neutral or dissatisfied
+SRV-80948,Male,Loyal Customer,47,Personal Travel,Business,2869,1,3,2,3,1,4,24,neutral or dissatisfied
+SRV-80949,Female,Loyal Customer,34,Business travel,Eco,1053,3,4,3,2,4,4,6,neutral or dissatisfied
+SRV-80950,Male,Disloyal Customer,50,Business travel,Eco,861,2,1,2,2,3,3,1,neutral or dissatisfied
+SRV-80951,Male,Loyal Customer,35,Business travel,Business,748,4,2,3,3,3,2,9,neutral or dissatisfied
+SRV-80952,Female,Disloyal Customer,18,Business travel,Business,1525,3,4,5,3,3,2,2,neutral or dissatisfied
+SRV-80953,Female,Loyal Customer,20,Business travel,Business,314,3,3,3,4,2,5,11,neutral or dissatisfied
+SRV-80954,Male,Disloyal Customer,18,Business travel,Eco,643,2,2,4,1,3,3,0,neutral or dissatisfied
+SRV-80955,Female,Loyal Customer,52,Business travel,Eco,310,2,4,1,2,1,3,1,neutral or dissatisfied
+SRV-80956,Male,Loyal Customer,25,Personal Travel,Business,2063,1,2,4,3,2,4,9,neutral or dissatisfied
+SRV-80957,Female,Loyal Customer,40,Personal Travel,Eco,798,3,2,2,3,5,5,34,neutral or dissatisfied
+SRV-80958,Male,Loyal Customer,24,Business travel,Eco,355,2,3,2,2,3,2,23,neutral or dissatisfied
+SRV-80959,Male,Loyal Customer,32,Business travel,Eco,266,4,1,2,2,4,1,35,neutral or dissatisfied
+SRV-80960,Female,Loyal Customer,18,Business travel,Eco Plus,1360,2,3,3,4,2,1,23,neutral or dissatisfied
+SRV-80961,Male,Loyal Customer,30,Business travel,Business,951,2,3,3,5,3,3,16,neutral or dissatisfied
+SRV-80962,Female,Disloyal Customer,22,Business travel,Eco,3648,1,2,3,1,4,4,16,neutral or dissatisfied
+SRV-80963,Male,Disloyal Customer,28,Business travel,Business,228,2,4,3,3,4,3,11,neutral or dissatisfied
+SRV-80964,Male,Loyal Customer,39,Personal Travel,Business,607,3,3,2,3,3,4,1,neutral or dissatisfied
+SRV-80965,Female,Loyal Customer,29,Personal Travel,Eco,981,2,1,2,2,2,4,0,neutral or dissatisfied
+SRV-80966,Male,Loyal Customer,41,Business travel,Business,5653,2,2,2,4,2,3,1,neutral or dissatisfied
+SRV-80967,Male,Loyal Customer,40,Personal Travel,Eco,2281,2,1,2,2,4,5,2,neutral or dissatisfied
+SRV-80968,Female,Loyal Customer,22,Personal Travel,Eco,566,1,1,1,2,2,3,8,neutral or dissatisfied
+SRV-80969,Female,Loyal Customer,75,Business travel,Eco,3926,1,2,1,3,3,4,8,neutral or dissatisfied
+SRV-80970,Female,Disloyal Customer,45,Personal Travel,Business,1437,2,2,2,3,2,4,36,neutral or dissatisfied
+SRV-80971,Male,Loyal Customer,52,Business travel,Business,2872,4,3,3,5,2,4,11,satisfied
+SRV-80972,Female,Loyal Customer,27,Business travel,Eco,538,1,1,1,2,1,4,21,neutral or dissatisfied
+SRV-80973,Female,Loyal Customer,49,Personal Travel,Eco,586,2,2,3,2,3,3,33,neutral or dissatisfied
+SRV-80974,Female,Disloyal Customer,40,Business travel,Eco,400,2,1,1,3,2,2,2,neutral or dissatisfied
+SRV-80975,Female,Disloyal Customer,38,Business travel,Business,1183,4,3,3,4,5,4,31,neutral or dissatisfied
+SRV-80976,Female,Loyal Customer,52,Business travel,Eco,619,1,3,2,2,4,5,8,neutral or dissatisfied
+SRV-80977,Female,Loyal Customer,36,Personal Travel,Business,1719,2,3,4,4,2,4,4,neutral or dissatisfied
+SRV-80978,Male,Disloyal Customer,51,Personal Travel,Business,4135,3,4,3,4,3,3,2,neutral or dissatisfied
+SRV-80979,Male,Loyal Customer,26,Business travel,Eco,1895,1,2,2,3,2,3,1,neutral or dissatisfied
+SRV-80980,Male,Loyal Customer,52,Personal Travel,Eco,255,2,1,2,4,3,3,11,neutral or dissatisfied
+SRV-80981,Male,Loyal Customer,60,Business travel,Eco,820,2,1,3,2,1,3,13,neutral or dissatisfied
+SRV-80982,Male,Loyal Customer,30,Personal Travel,Eco Plus,1384,2,3,2,1,3,4,41,neutral or dissatisfied
+SRV-80983,Female,Loyal Customer,46,Personal Travel,Business,453,4,3,3,3,4,4,11,satisfied
+SRV-80984,Female,Loyal Customer,41,Personal Travel,Eco,2922,1,3,2,1,2,2,18,neutral or dissatisfied
+SRV-80985,Female,Loyal Customer,67,Business travel,Eco,301,1,2,4,2,3,4,44,neutral or dissatisfied
+SRV-80986,Male,Disloyal Customer,58,Personal Travel,Eco,842,3,3,1,4,3,5,2,neutral or dissatisfied
+SRV-80987,Female,Loyal Customer,45,Business travel,Eco,419,2,1,2,2,5,3,15,neutral or dissatisfied
+SRV-80988,Male,Loyal Customer,25,Personal Travel,Eco,1922,3,3,3,1,2,3,22,neutral or dissatisfied
+SRV-80989,Male,Loyal Customer,46,Business travel,Eco,1356,3,4,5,2,3,3,45,neutral or dissatisfied
+SRV-80990,Male,Loyal Customer,61,Personal Travel,Eco,1018,1,1,3,5,1,3,9,neutral or dissatisfied
+SRV-80991,Female,Disloyal Customer,55,Business travel,Business,1148,3,4,4,3,1,4,0,neutral or dissatisfied
+SRV-80992,Male,Loyal Customer,18,Personal Travel,Eco,266,3,1,3,2,3,4,33,neutral or dissatisfied
+SRV-80993,Female,Disloyal Customer,48,Personal Travel,Eco,1496,3,3,4,3,1,4,3,neutral or dissatisfied
+SRV-80994,Male,Loyal Customer,27,Personal Travel,Eco,2122,2,1,3,4,2,3,9,neutral or dissatisfied
+SRV-80995,Male,Loyal Customer,50,Business travel,Business,851,3,3,3,4,4,3,3,neutral or dissatisfied
+SRV-80996,Male,Loyal Customer,27,Business travel,Business,728,5,3,2,3,5,3,4,satisfied
+SRV-80997,Female,Disloyal Customer,18,Personal Travel,Business,1767,4,3,3,5,3,4,11,satisfied
+SRV-80998,Female,Loyal Customer,33,Business travel,Eco,1105,3,3,2,2,3,4,2,neutral or dissatisfied
+SRV-80999,Female,Disloyal Customer,43,Personal Travel,Eco,295,1,2,4,3,3,3,3,neutral or dissatisfied
+SRV-81000,Female,Loyal Customer,21,Business travel,Business,771,1,3,3,4,3,3,9,neutral or dissatisfied
+SRV-81001,Female,Loyal Customer,18,Personal Travel,Business,1901,2,4,5,3,3,4,9,satisfied
+SRV-81002,Female,Disloyal Customer,18,Personal Travel,Eco,1652,2,1,1,3,3,4,10,neutral or dissatisfied
+SRV-81003,Female,Loyal Customer,41,Personal Travel,Business,5612,3,3,2,4,5,4,10,satisfied
+SRV-81004,Female,Disloyal Customer,18,Business travel,Business,729,3,5,5,4,2,4,16,satisfied
+SRV-81005,Male,Disloyal Customer,45,Business travel,Eco,1029,1,2,1,2,2,4,3,neutral or dissatisfied
+SRV-81006,Male,Loyal Customer,49,Business travel,Eco,1510,3,1,3,2,4,2,12,neutral or dissatisfied
+SRV-81007,Male,Loyal Customer,38,Business travel,Eco,724,3,3,1,2,3,5,12,neutral or dissatisfied
+SRV-81008,Male,Disloyal Customer,20,Business travel,Business,605,4,4,4,3,3,1,45,neutral or dissatisfied
+SRV-81009,Male,Loyal Customer,22,Business travel,Business,921,3,2,3,4,2,3,28,neutral or dissatisfied
+SRV-81010,Female,Loyal Customer,55,Business travel,Business,1174,2,4,4,5,2,2,17,neutral or dissatisfied
+SRV-81011,Male,Disloyal Customer,31,Business travel,Business,924,2,5,2,4,4,4,21,satisfied
+SRV-81012,Female,Loyal Customer,42,Business travel,Eco Plus,3309,4,3,1,2,2,2,17,neutral or dissatisfied
+SRV-81013,Male,Loyal Customer,31,Business travel,Eco,310,1,2,3,3,3,4,8,neutral or dissatisfied
+SRV-81014,Female,Disloyal Customer,20,Business travel,Business,794,3,3,3,4,3,3,8,neutral or dissatisfied
+SRV-81015,Male,Disloyal Customer,20,Business travel,Eco,4277,1,3,2,1,1,3,5,neutral or dissatisfied
+SRV-81016,Male,Disloyal Customer,48,Business travel,Eco,444,2,3,1,4,2,4,9,neutral or dissatisfied
+SRV-81017,Female,Disloyal Customer,38,Business travel,Eco,3546,2,2,2,5,4,2,1,neutral or dissatisfied
+SRV-81018,Male,Loyal Customer,36,Business travel,Business,2943,3,5,4,4,4,3,10,satisfied
+SRV-81019,Female,Loyal Customer,35,Business travel,Eco,2819,4,3,3,3,2,3,28,neutral or dissatisfied
+SRV-81020,Female,Loyal Customer,31,Business travel,Eco,410,3,3,1,2,3,4,23,neutral or dissatisfied
+SRV-81021,Male,Disloyal Customer,24,Personal Travel,Eco,1946,2,3,2,1,2,4,5,neutral or dissatisfied
+SRV-81022,Male,Loyal Customer,38,Business travel,Business,1911,2,2,5,5,3,3,0,neutral or dissatisfied
+SRV-81023,Female,Loyal Customer,18,Personal Travel,Eco,904,2,4,3,3,2,4,4,neutral or dissatisfied
+SRV-81024,Female,Loyal Customer,38,Personal Travel,Eco Plus,999,2,4,2,3,2,2,3,neutral or dissatisfied
+SRV-81025,Female,Disloyal Customer,36,Business travel,Business,810,2,4,4,4,3,3,1,neutral or dissatisfied
+SRV-81026,Male,Loyal Customer,30,Business travel,Eco,1245,5,1,4,2,3,3,7,neutral or dissatisfied
+SRV-81027,Female,Loyal Customer,45,Business travel,Eco,879,2,3,2,4,2,4,4,neutral or dissatisfied
+SRV-81028,Male,Disloyal Customer,18,Business travel,Eco,2853,3,2,3,4,2,5,42,neutral or dissatisfied
+SRV-81029,Female,Loyal Customer,45,Business travel,Eco,495,1,1,4,4,3,4,47,neutral or dissatisfied
+SRV-81030,Female,Loyal Customer,43,Business travel,Eco,607,1,2,3,3,2,2,50,neutral or dissatisfied
+SRV-81031,Female,Loyal Customer,35,Personal Travel,Eco Plus,411,2,1,1,2,4,2,17,neutral or dissatisfied
+SRV-81032,Female,Loyal Customer,34,Business travel,Business,6308,4,3,2,2,3,2,5,neutral or dissatisfied
+SRV-81033,Male,Disloyal Customer,45,Business travel,Eco,919,4,2,1,3,4,3,28,neutral or dissatisfied
+SRV-81034,Male,Loyal Customer,34,Business travel,Business,262,3,3,3,3,4,3,0,neutral or dissatisfied
+SRV-81035,Female,Disloyal Customer,38,Personal Travel,Eco Plus,1983,2,3,1,1,4,4,7,neutral or dissatisfied
+SRV-81036,Female,Disloyal Customer,33,Business travel,Eco Plus,278,2,2,1,3,4,4,0,neutral or dissatisfied
+SRV-81037,Female,Disloyal Customer,34,Business travel,Eco Plus,538,2,3,2,3,3,3,35,neutral or dissatisfied
+SRV-81038,Male,Loyal Customer,33,Business travel,Eco,1075,2,1,3,3,2,3,14,neutral or dissatisfied
+SRV-81039,Male,Loyal Customer,34,Business travel,Business,852,5,2,4,5,1,2,30,neutral or dissatisfied
+SRV-81040,Female,Disloyal Customer,30,Personal Travel,Eco,1337,1,3,1,2,3,3,40,neutral or dissatisfied
+SRV-81041,Female,Loyal Customer,35,Personal Travel,Eco Plus,1232,2,1,3,2,2,3,25,neutral or dissatisfied
+SRV-81042,Male,Loyal Customer,18,Business travel,Eco,1469,3,4,3,3,2,4,0,neutral or dissatisfied
+SRV-81043,Female,Loyal Customer,47,Business travel,Eco,3537,4,1,2,1,4,5,4,neutral or dissatisfied
+SRV-81044,Female,Loyal Customer,22,Personal Travel,Eco Plus,588,2,1,2,3,3,2,8,neutral or dissatisfied
+SRV-81045,Female,Disloyal Customer,30,Business travel,Eco,325,1,3,4,2,2,2,15,neutral or dissatisfied
+SRV-81046,Male,Loyal Customer,37,Personal Travel,Eco,324,1,3,2,4,1,2,5,neutral or dissatisfied
+SRV-81047,Female,Loyal Customer,45,Business travel,Eco Plus,1062,3,1,4,2,3,4,68,neutral or dissatisfied
+SRV-81048,Female,Loyal Customer,38,Business travel,Eco Plus,699,4,1,2,3,3,4,20,neutral or dissatisfied
+SRV-81049,Male,Disloyal Customer,36,Personal Travel,Business,3031,4,4,4,4,2,3,8,satisfied
+SRV-81050,Female,Loyal Customer,35,Personal Travel,Eco,568,1,1,2,3,2,2,56,neutral or dissatisfied
+SRV-81051,Male,Disloyal Customer,44,Business travel,Eco Plus,404,1,3,4,3,3,1,7,neutral or dissatisfied
+SRV-81052,Male,Disloyal Customer,28,Business travel,Eco,740,1,4,1,3,3,3,15,neutral or dissatisfied
+SRV-81053,Female,Loyal Customer,43,Personal Travel,Eco,206,2,4,1,3,1,2,20,neutral or dissatisfied
+SRV-81054,Male,Loyal Customer,40,Personal Travel,Eco,528,3,3,2,2,4,5,2,neutral or dissatisfied
+SRV-81055,Female,Disloyal Customer,57,Business travel,Eco,332,4,2,1,3,3,3,1,neutral or dissatisfied
+SRV-81056,Female,Loyal Customer,45,Business travel,Eco,779,3,3,1,3,3,2,10,neutral or dissatisfied
+SRV-81057,Female,Loyal Customer,37,Personal Travel,Eco,1233,2,2,2,2,2,3,13,neutral or dissatisfied
+SRV-81058,Male,Loyal Customer,28,Personal Travel,Eco,2041,2,2,1,4,2,4,4,neutral or dissatisfied
+SRV-81059,Female,Loyal Customer,46,Business travel,Eco,2218,2,3,1,2,3,1,33,neutral or dissatisfied
+SRV-81060,Female,Loyal Customer,40,Business travel,Eco,1076,1,2,3,3,2,4,0,neutral or dissatisfied
+SRV-81061,Male,Loyal Customer,38,Personal Travel,Eco,3508,2,3,2,3,3,3,15,neutral or dissatisfied
+SRV-81062,Male,Disloyal Customer,52,Personal Travel,Eco,2142,3,2,4,2,3,3,1,neutral or dissatisfied
+SRV-81063,Male,Loyal Customer,33,Business travel,Eco,1162,1,2,1,2,2,4,17,neutral or dissatisfied
+SRV-81064,Male,Loyal Customer,51,Personal Travel,Eco,956,2,3,3,3,3,3,0,neutral or dissatisfied
+SRV-81065,Female,Loyal Customer,38,Business travel,Business,3839,2,2,5,4,3,3,3,neutral or dissatisfied
+SRV-81066,Female,Loyal Customer,38,Personal Travel,Business,1143,1,2,4,5,3,3,1,neutral or dissatisfied
+SRV-81067,Female,Disloyal Customer,46,Personal Travel,Business,406,1,3,2,4,5,4,9,neutral or dissatisfied
+SRV-81068,Male,Loyal Customer,37,Personal Travel,Business,1264,3,2,4,2,4,3,1,neutral or dissatisfied
+SRV-81069,Male,Loyal Customer,32,Business travel,Eco Plus,375,1,2,2,2,3,5,1,neutral or dissatisfied
+SRV-81070,Female,Loyal Customer,25,Personal Travel,Eco,3453,1,2,2,3,1,3,7,neutral or dissatisfied
+SRV-81071,Female,Loyal Customer,30,Business travel,Eco,494,4,2,1,1,2,3,11,neutral or dissatisfied
+SRV-81072,Male,Loyal Customer,24,Personal Travel,Eco,1967,1,4,4,2,3,3,4,neutral or dissatisfied
+SRV-81073,Female,Loyal Customer,41,Personal Travel,Business,530,2,3,3,3,4,3,28,neutral or dissatisfied
+SRV-81074,Male,Loyal Customer,55,Personal Travel,Eco,760,1,4,1,3,1,2,21,neutral or dissatisfied
+SRV-81075,Female,Loyal Customer,27,Business travel,Eco,1811,4,2,1,2,3,4,18,neutral or dissatisfied
+SRV-81076,Male,Disloyal Customer,38,Business travel,Eco,1948,4,3,3,2,4,4,11,neutral or dissatisfied
+SRV-81077,Male,Loyal Customer,35,Personal Travel,Eco Plus,1385,2,3,1,2,3,4,1,neutral or dissatisfied
+SRV-81078,Male,Loyal Customer,43,Business travel,Eco,863,3,2,1,3,3,5,33,neutral or dissatisfied
+SRV-81079,Female,Loyal Customer,51,Business travel,Business,1951,2,4,2,3,5,3,2,neutral or dissatisfied
+SRV-81080,Male,Loyal Customer,47,Business travel,Business,1752,3,2,2,3,2,3,10,neutral or dissatisfied
+SRV-81081,Female,Disloyal Customer,43,Business travel,Eco,573,3,2,1,4,2,4,24,neutral or dissatisfied
+SRV-81082,Male,Loyal Customer,49,Business travel,Business,225,1,4,2,3,5,4,0,neutral or dissatisfied
+SRV-81083,Female,Loyal Customer,18,Personal Travel,Business,856,2,4,4,3,5,4,2,satisfied
+SRV-81084,Male,Loyal Customer,50,Business travel,Eco,219,1,1,1,4,3,3,1,neutral or dissatisfied
+SRV-81085,Female,Loyal Customer,38,Business travel,Eco,1998,2,3,2,1,2,2,36,neutral or dissatisfied
+SRV-81086,Male,Disloyal Customer,41,Personal Travel,Eco,2346,1,3,2,3,2,2,0,neutral or dissatisfied
+SRV-81087,Female,Loyal Customer,46,Business travel,Eco,717,3,1,4,3,2,4,11,neutral or dissatisfied
+SRV-81088,Female,Loyal Customer,23,Business travel,Business,2517,3,4,5,4,4,2,8,satisfied
+SRV-81089,Male,Disloyal Customer,39,Business travel,Business,664,3,3,2,5,2,3,9,neutral or dissatisfied
+SRV-81090,Male,Disloyal Customer,39,Business travel,Eco,595,2,3,1,2,4,2,5,neutral or dissatisfied
+SRV-81091,Female,Disloyal Customer,34,Business travel,Eco,4658,2,3,1,3,3,3,3,neutral or dissatisfied
+SRV-81092,Female,Loyal Customer,28,Business travel,Eco,2384,2,2,1,4,2,2,11,neutral or dissatisfied
+SRV-81093,Female,Loyal Customer,41,Business travel,Business,1866,2,2,4,4,2,3,2,neutral or dissatisfied
+SRV-81094,Female,Loyal Customer,46,Personal Travel,Business,4467,3,4,1,3,2,4,1,neutral or dissatisfied
+SRV-81095,Male,Loyal Customer,31,Personal Travel,Eco Plus,877,2,3,2,2,4,1,9,neutral or dissatisfied
+SRV-81096,Male,Loyal Customer,49,Business travel,Business,3871,3,2,4,5,3,2,2,neutral or dissatisfied
+SRV-81097,Female,Loyal Customer,18,Personal Travel,Business,768,2,3,3,4,1,2,37,neutral or dissatisfied
+SRV-81098,Male,Loyal Customer,45,Business travel,Business,222,1,3,2,4,3,3,7,neutral or dissatisfied
+SRV-81099,Female,Disloyal Customer,48,Business travel,Eco Plus,329,1,1,1,1,4,4,43,neutral or dissatisfied
+SRV-81100,Female,Loyal Customer,28,Business travel,Business,1422,3,3,4,4,2,4,16,neutral or dissatisfied
+SRV-81101,Male,Loyal Customer,31,Business travel,Business,725,3,2,5,3,2,1,0,neutral or dissatisfied
+SRV-81102,Female,Loyal Customer,25,Business travel,Business,1958,3,4,5,2,4,3,2,satisfied
+SRV-81103,Male,Loyal Customer,32,Business travel,Eco,311,3,2,3,3,1,1,19,neutral or dissatisfied
+SRV-81104,Male,Disloyal Customer,44,Personal Travel,Eco Plus,377,1,1,4,1,2,3,11,neutral or dissatisfied
+SRV-81105,Female,Loyal Customer,38,Business travel,Business,888,3,2,3,5,3,3,3,neutral or dissatisfied
+SRV-81106,Female,Disloyal Customer,39,Personal Travel,Business,895,3,4,3,4,3,4,12,satisfied
+SRV-81107,Male,Loyal Customer,38,Business travel,Business,603,2,2,4,4,5,4,6,satisfied
+SRV-81108,Male,Loyal Customer,22,Business travel,Eco,562,1,2,1,2,2,3,8,neutral or dissatisfied
+SRV-81109,Female,Disloyal Customer,33,Business travel,Eco,1153,1,3,1,3,2,3,31,neutral or dissatisfied
+SRV-81110,Female,Loyal Customer,24,Business travel,Eco,6997,1,2,3,2,4,4,10,neutral or dissatisfied
+SRV-81111,Female,Loyal Customer,53,Business travel,Business,4676,5,3,2,3,2,1,22,neutral or dissatisfied
+SRV-81112,Male,Loyal Customer,34,Business travel,Eco,2274,4,2,2,3,2,3,7,neutral or dissatisfied
+SRV-81113,Male,Loyal Customer,32,Business travel,Business,967,3,2,3,4,1,3,0,neutral or dissatisfied
+SRV-81114,Male,Disloyal Customer,40,Business travel,Eco,1942,4,3,1,2,3,3,32,neutral or dissatisfied
+SRV-81115,Female,Loyal Customer,45,Personal Travel,Business,3474,1,3,5,3,2,4,13,neutral or dissatisfied
+SRV-81116,Female,Loyal Customer,44,Personal Travel,Eco Plus,3258,1,4,1,2,4,3,5,neutral or dissatisfied
+SRV-81117,Male,Loyal Customer,47,Business travel,Eco,685,1,1,3,2,3,2,34,neutral or dissatisfied
+SRV-81118,Female,Loyal Customer,32,Personal Travel,Business,425,2,2,5,5,5,3,4,satisfied
+SRV-81119,Male,Loyal Customer,26,Business travel,Eco,1860,4,2,1,3,4,3,15,neutral or dissatisfied
+SRV-81120,Male,Loyal Customer,28,Business travel,Eco,1877,2,3,4,3,4,2,6,neutral or dissatisfied
+SRV-81121,Male,Loyal Customer,26,Business travel,Business,322,2,2,2,3,3,2,11,neutral or dissatisfied
+SRV-81122,Male,Loyal Customer,45,Business travel,Eco,2739,4,3,4,2,1,3,6,neutral or dissatisfied
+SRV-81123,Female,Loyal Customer,65,Business travel,Eco,799,2,3,1,3,4,3,5,neutral or dissatisfied
+SRV-81124,Female,Loyal Customer,63,Business travel,Eco,1924,1,3,1,1,4,3,4,neutral or dissatisfied
+SRV-81125,Male,Loyal Customer,44,Personal Travel,Eco,1869,2,3,3,2,3,4,8,neutral or dissatisfied
+SRV-81126,Male,Loyal Customer,26,Business travel,Business,966,2,4,4,3,3,2,0,neutral or dissatisfied
+SRV-81127,Male,Loyal Customer,37,Business travel,Eco Plus,515,2,2,2,1,2,3,16,neutral or dissatisfied
+SRV-81128,Male,Loyal Customer,46,Personal Travel,Eco,501,4,2,2,2,4,2,9,neutral or dissatisfied
+SRV-81129,Male,Loyal Customer,42,Business travel,Business,1093,3,2,2,4,3,2,22,neutral or dissatisfied
+SRV-81130,Male,Disloyal Customer,38,Business travel,Eco,1909,2,4,2,2,1,3,2,neutral or dissatisfied
+SRV-81131,Male,Loyal Customer,40,Business travel,Business,1435,4,4,3,4,4,5,5,satisfied
+SRV-81132,Male,Loyal Customer,45,Business travel,Business,1177,4,2,1,4,4,4,0,neutral or dissatisfied
+SRV-81133,Male,Loyal Customer,20,Business travel,Eco,743,2,1,2,2,2,2,0,neutral or dissatisfied
+SRV-81134,Female,Loyal Customer,45,Business travel,Eco,1624,1,2,3,2,2,5,2,neutral or dissatisfied
+SRV-81135,Female,Loyal Customer,45,Personal Travel,Eco,3292,1,2,2,4,3,5,13,neutral or dissatisfied
+SRV-81136,Female,Loyal Customer,26,Personal Travel,Business,2208,1,3,1,4,3,4,25,neutral or dissatisfied
+SRV-81137,Male,Disloyal Customer,40,Business travel,Eco,1420,1,3,1,1,4,1,21,neutral or dissatisfied
+SRV-81138,Male,Loyal Customer,54,Business travel,Business,1879,3,3,1,4,3,2,14,neutral or dissatisfied
+SRV-81139,Female,Loyal Customer,22,Business travel,Eco,996,3,2,2,3,3,2,6,neutral or dissatisfied
+SRV-81140,Female,Loyal Customer,34,Personal Travel,Eco,1388,1,4,4,4,5,3,3,neutral or dissatisfied
+SRV-81141,Male,Loyal Customer,55,Business travel,Business,343,3,3,4,4,2,4,26,neutral or dissatisfied
+SRV-81142,Male,Loyal Customer,43,Business travel,Business,1028,4,3,3,5,4,4,0,satisfied
+SRV-81143,Male,Loyal Customer,23,Business travel,Eco,414,3,1,1,2,4,3,1,neutral or dissatisfied
+SRV-81144,Female,Loyal Customer,58,Business travel,Eco Plus,2567,2,1,2,2,3,3,21,neutral or dissatisfied
+SRV-81145,Female,Loyal Customer,60,Business travel,Eco,1209,1,2,3,4,2,2,22,neutral or dissatisfied
+SRV-81146,Male,Disloyal Customer,18,Business travel,Business,927,4,4,1,3,3,3,1,neutral or dissatisfied
+SRV-81147,Male,Loyal Customer,33,Business travel,Business,523,4,4,2,3,3,3,16,neutral or dissatisfied
+SRV-81148,Female,Loyal Customer,41,Personal Travel,Eco,242,3,2,2,2,3,3,2,neutral or dissatisfied
+SRV-81149,Female,Loyal Customer,53,Business travel,Eco,233,2,2,4,2,4,4,1,neutral or dissatisfied
+SRV-81150,Female,Loyal Customer,29,Business travel,Eco,1865,4,3,2,1,3,2,13,neutral or dissatisfied
+SRV-81151,Male,Disloyal Customer,33,Business travel,Business,1971,2,2,2,4,4,2,34,neutral or dissatisfied
+SRV-81152,Male,Loyal Customer,48,Business travel,Eco,780,2,1,2,3,2,4,2,neutral or dissatisfied
+SRV-81153,Female,Loyal Customer,43,Personal Travel,Business,3418,4,4,3,2,3,2,3,neutral or dissatisfied
+SRV-81154,Female,Loyal Customer,50,Business travel,Business,965,1,3,1,4,3,2,9,neutral or dissatisfied
+SRV-81155,Male,Loyal Customer,36,Personal Travel,Eco,493,1,2,1,2,3,4,34,neutral or dissatisfied
+SRV-81156,Male,Loyal Customer,46,Personal Travel,Eco Plus,1545,2,2,3,2,2,5,20,neutral or dissatisfied
+SRV-81157,Female,Disloyal Customer,33,Business travel,Eco Plus,1352,3,3,3,4,4,4,5,satisfied
+SRV-81158,Male,Disloyal Customer,68,Business travel,Eco,2116,3,3,3,3,2,4,15,neutral or dissatisfied
+SRV-81159,Male,Loyal Customer,50,Business travel,Eco,836,2,4,2,3,2,4,1,neutral or dissatisfied
+SRV-81160,Male,Loyal Customer,36,Business travel,Eco,4111,1,2,1,3,2,5,6,neutral or dissatisfied
+SRV-81161,Male,Loyal Customer,48,Personal Travel,Eco,1271,3,2,2,3,3,4,2,neutral or dissatisfied
+SRV-81162,Male,Loyal Customer,42,Business travel,Eco,1056,2,1,3,4,4,2,14,neutral or dissatisfied
+SRV-81163,Male,Loyal Customer,32,Business travel,Business,314,4,3,5,3,2,5,15,satisfied
+SRV-81164,Male,Loyal Customer,32,Business travel,Business,495,4,2,2,4,3,2,0,neutral or dissatisfied
+SRV-81165,Male,Disloyal Customer,32,Business travel,Eco,298,2,4,2,2,3,3,7,neutral or dissatisfied
+SRV-81166,Male,Disloyal Customer,41,Business travel,Eco,595,1,4,2,3,3,4,5,neutral or dissatisfied
+SRV-81167,Male,Disloyal Customer,29,Business travel,Eco,2510,4,2,3,3,3,2,17,neutral or dissatisfied
+SRV-81168,Male,Loyal Customer,41,Business travel,Business,1299,1,4,1,4,3,2,15,neutral or dissatisfied
+SRV-81169,Female,Disloyal Customer,38,Personal Travel,Eco,1401,3,2,3,5,3,3,49,neutral or dissatisfied
+SRV-81170,Male,Loyal Customer,44,Business travel,Business,280,3,2,4,3,4,4,6,neutral or dissatisfied
+SRV-81171,Male,Loyal Customer,40,Business travel,Business,1634,1,3,4,3,3,3,3,neutral or dissatisfied
+SRV-81172,Male,Loyal Customer,36,Personal Travel,Eco Plus,6423,1,2,3,2,4,4,7,neutral or dissatisfied
+SRV-81173,Male,Loyal Customer,42,Business travel,Business,682,4,3,2,3,4,4,11,neutral or dissatisfied
+SRV-81174,Female,Loyal Customer,60,Business travel,Eco,921,3,3,1,2,3,2,14,neutral or dissatisfied
+SRV-81175,Female,Loyal Customer,50,Business travel,Business,770,3,4,2,2,4,2,7,neutral or dissatisfied
+SRV-81176,Male,Loyal Customer,33,Personal Travel,Business,671,3,3,4,2,2,3,40,neutral or dissatisfied
+SRV-81177,Female,Loyal Customer,69,Business travel,Eco,623,1,3,3,4,5,1,0,neutral or dissatisfied
+SRV-81178,Female,Loyal Customer,55,Business travel,Eco,269,2,4,1,4,3,4,5,neutral or dissatisfied
+SRV-81179,Female,Loyal Customer,37,Business travel,Eco Plus,865,1,2,1,3,2,3,87,neutral or dissatisfied
+SRV-81180,Female,Disloyal Customer,24,Business travel,Eco,207,2,3,1,2,4,5,5,neutral or dissatisfied
+SRV-81181,Female,Loyal Customer,54,Business travel,Business,1941,3,5,3,2,2,4,1,neutral or dissatisfied
+SRV-81182,Male,Loyal Customer,41,Business travel,Eco,1075,1,4,1,4,2,2,5,neutral or dissatisfied
+SRV-81183,Female,Loyal Customer,31,Business travel,Business,4422,3,5,3,3,3,3,7,neutral or dissatisfied
+SRV-81184,Male,Disloyal Customer,18,Business travel,Eco Plus,1034,2,3,3,2,2,4,4,neutral or dissatisfied
+SRV-81185,Female,Disloyal Customer,41,Business travel,Eco Plus,1339,2,2,3,2,1,1,35,neutral or dissatisfied
+SRV-81186,Male,Loyal Customer,28,Business travel,Business,854,1,4,4,4,4,2,28,neutral or dissatisfied
+SRV-81187,Female,Loyal Customer,39,Business travel,Eco,860,2,2,4,4,2,3,52,neutral or dissatisfied
+SRV-81188,Male,Disloyal Customer,34,Personal Travel,Eco,7244,3,4,3,3,3,4,7,neutral or dissatisfied
+SRV-81189,Female,Loyal Customer,39,Business travel,Business,621,3,2,2,5,3,2,4,neutral or dissatisfied
+SRV-81190,Male,Loyal Customer,42,Personal Travel,Business,498,2,2,4,4,2,4,49,neutral or dissatisfied
+SRV-81191,Female,Loyal Customer,45,Business travel,Eco,488,3,1,1,1,2,4,6,neutral or dissatisfied
+SRV-81192,Male,Disloyal Customer,28,Business travel,Eco,416,1,1,2,1,3,4,1,neutral or dissatisfied
+SRV-81193,Female,Loyal Customer,43,Personal Travel,Eco Plus,3301,1,3,1,3,1,2,3,neutral or dissatisfied
+SRV-81194,Male,Disloyal Customer,21,Business travel,Business,265,3,3,5,4,4,4,19,satisfied
+SRV-81195,Male,Disloyal Customer,35,Business travel,Business,501,5,3,3,3,4,4,34,neutral or dissatisfied
+SRV-81196,Female,Loyal Customer,19,Personal Travel,Eco,417,4,2,1,3,2,3,0,neutral or dissatisfied
+SRV-81197,Female,Loyal Customer,49,Personal Travel,Business,1960,4,4,4,3,1,4,5,neutral or dissatisfied
+SRV-81198,Male,Loyal Customer,50,Personal Travel,Eco,6707,2,2,2,1,2,2,16,neutral or dissatisfied
+SRV-81199,Male,Disloyal Customer,23,Personal Travel,Eco Plus,1930,2,3,3,3,2,2,3,neutral or dissatisfied
+SRV-81200,Female,Disloyal Customer,26,Personal Travel,Business,3888,3,2,2,3,3,2,1,neutral or dissatisfied
